@@ -1,0 +1,6121 @@
+{
+  "summary": {
+    "proved": 446,
+    "failed": 550,
+    "discarded": 4,
+    "total": 1000,
+    "pass_rate": 0.446,
+    "failure_rate": 0.554,
+    "avg_total_time": 113.53433882711403,
+    "avg_actor_time": 16.91833774320572,
+    "avg_environment_time": 91.89855050466147,
+    "avg_num_total_nodes": 377.3925702811245,
+    "avg_num_searched_nodes": 12.176706827309237,
+    "step_level_metrics": {
+      "supported": false,
+      "reason": "Not exposed by DistributedProver"
+    }
+  },
+  "config": {
+    "data_path": "data/leandojo_benchmark_4/random",
+    "split": "test",
+    "num_theorems": 1000,
+    "timeout": 180,
+    "max_expansions": 1500,
+    "num_workers": 1,
+    "num_gpus": 1,
+    "num_sampled_tactics": 64,
+    "gen_ckpt_path": "kaiyuy/leandojo-lean4-tacgen-byt5-small",
+    "save_json": "outputs/reprover_test1000.json"
+  },
+  "rows": [
+    {
+      "theorem": "IsPGroup.powEquiv_symm_apply",
+      "status": "Proved",
+      "proof": [
+        "simp [powEquiv]"
+      ]
+    },
+    {
+      "theorem": "Polynomial.trinomial_leading_coeff'",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Fin.succAbove_ne_zero",
+      "status": "Proved",
+      "proof": [
+        "unfold succAbove",
+        "split_ifs <;> simp [*]",
+        "exact b.succ_ne_zero"
+      ]
+    },
+    {
+      "theorem": "lowerBounds_singleton",
+      "status": "Proved",
+      "proof": [
+        "simp [lowerBounds, Iic]"
+      ]
+    },
+    {
+      "theorem": "mulIndicator_biUnion_finset_eventuallyEq",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "deriv_neg''",
+      "status": "Proved",
+      "proof": [
+        "simp"
+      ]
+    },
+    {
+      "theorem": "SimpleGraph.Iso.toEmbedding_completeGraph",
+      "status": "Proved",
+      "proof": [
+        "rfl"
+      ]
+    },
+    {
+      "theorem": "EMetric.isClosed_subsets_of_isClosed",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "CategoryTheory.yonedaEvaluation_map_down",
+      "status": "Proved",
+      "proof": [
+        "rfl"
+      ]
+    },
+    {
+      "theorem": "BooleanAlgebra.le_iff_atom_le_imp",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "PartialHomeomorph.eventually_left_inverse'",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Finset.le_sup'",
+      "status": "Proved",
+      "proof": [
+        "rw [← WithBot.coe_le_coe]",
+        "simp",
+        "cases s",
+        "apply Finset.le_sup h"
+      ]
+    },
+    {
+      "theorem": "Zsqrtd.nonneg_mul",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "ArithmeticFunction.sigma_apply",
+      "status": "Proved",
+      "proof": [
+        "rfl"
+      ]
+    },
+    {
+      "theorem": "Vector.replicate_succ_to_snoc",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Matroid.Basis.base_restrict",
+      "status": "Proved",
+      "proof": [
+        "exact h.restrict_base"
+      ]
+    },
+    {
+      "theorem": "Part.induction_on",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Action.tensor_hom",
+      "status": "Proved",
+      "proof": [
+        "rfl"
+      ]
+    },
+    {
+      "theorem": "FractionalIdeal.coe_spanSingleton",
+      "status": "Proved",
+      "proof": [
+        "simp [spanSingleton]"
+      ]
+    },
+    {
+      "theorem": "Finsupp.card_Ico",
+      "status": "Proved",
+      "proof": [
+        "rw [card_Ico_eq_card_Icc_sub_one, card_Icc]"
+      ]
+    },
+    {
+      "theorem": "equiv_iff_sameRay",
+      "status": "Proved",
+      "proof": [
+        "rfl"
+      ]
+    },
+    {
+      "theorem": "Metric.isBounded_closure_iff",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "ContinuousAt.comp_lowerSemicontinuousWithinAt_antitone",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "InnerProductGeometry.angle_comm",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "edist_mul_right",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "OreLocalization.mul_div_one",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "NonUnitalSubsemiring.gc_map_comap",
+      "status": "Proved",
+      "proof": [
+        "intro x y",
+        "exact map_le_iff_le_comap"
+      ]
+    },
+    {
+      "theorem": "UInt8.ext",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "MeasureTheory.IntegrableOn.congr_fun_ae",
+      "status": "Proved",
+      "proof": [
+        "rw [IntegrableOn] at h ⊢",
+        "rwa [integrable_congr hst] at h"
+      ]
+    },
+    {
+      "theorem": "Ordinal.lift_add",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "WeierstrassCurve.Jacobian.Point.add_point",
+      "status": "Proved",
+      "proof": [
+        "induction P <;> rfl"
+      ]
+    },
+    {
+      "theorem": "AlgEquiv.toLinearEquiv_symm",
+      "status": "Proved",
+      "proof": [
+        "rfl"
+      ]
+    },
+    {
+      "theorem": "Module.End.IsSemisimple.minpoly_squarefree",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "List.Subperm.cons_right",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Nat.digits_of_lt",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "LipschitzWith.pow_end",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Finsupp.neLocus_self_sub_right",
+      "status": "Proved",
+      "proof": [
+        "simp [sub_eq_add_neg]"
+      ]
+    },
+    {
+      "theorem": "smul_balancedCore_subset",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "TensorAlgebra.tprod_apply",
+      "status": "Proved",
+      "proof": [
+        "simp [tprod]"
+      ]
+    },
+    {
+      "theorem": "AffineSubspace.wOppSide_iff_exists_left",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Nat.bit0_val",
+      "status": "Proved",
+      "proof": [
+        "simp [bit0]",
+        "omega"
+      ]
+    },
+    {
+      "theorem": "compact_open_separated_mul_left",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "WithTop.succ_coe_top",
+      "status": "Proved",
+      "proof": [
+        "simp [succ]",
+        "simp [SuccOrder.succ]"
+      ]
+    },
+    {
+      "theorem": "Complex.arg_eq_nhds_of_re_neg_of_im_neg",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Equiv.swap_inv",
+      "status": "Proved",
+      "proof": [
+        "rfl"
+      ]
+    },
+    {
+      "theorem": "HomologicalComplex.pOpcyclesIso_hom_inv_id",
+      "status": "Proved",
+      "proof": [
+        "simp [pOpcyclesIso]"
+      ]
+    },
+    {
+      "theorem": "strictAntiOn_Iic_of_succ_lt",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "sub_div_sub_smul_slope_add_sub_div_sub_smul_slope",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Part.subsingleton",
+      "status": "Proved",
+      "proof": [
+        "intro a ha b hb",
+        "exact mem_unique ha hb"
+      ]
+    },
+    {
+      "theorem": "FirstOrder.Language.Embedding.coe_injective",
+      "status": "Proved",
+      "proof": [
+        "exact DFunLike.coe_injective"
+      ]
+    },
+    {
+      "theorem": "FiniteDimensional.finrank_self",
+      "status": "Proved",
+      "proof": [
+        "simp [finrank]"
+      ]
+    },
+    {
+      "theorem": "MeasureTheory.lintegral_pos_iff_support",
+      "status": "Proved",
+      "proof": [
+        "simp [pos_iff_ne_zero]",
+        "aesop"
+      ]
+    },
+    {
+      "theorem": "ValuationSubring.coe_unitGroupMulEquiv_apply",
+      "status": "Proved",
+      "proof": [
+        "rfl"
+      ]
+    },
+    {
+      "theorem": "AlgEquiv.coe_algHom_ofAlgHom",
+      "status": "Proved",
+      "proof": [
+        "rfl"
+      ]
+    },
+    {
+      "theorem": "Set.einfsep_anti",
+      "status": "Proved",
+      "proof": [
+        "simp_rw [einfsep, iInf_le_iff]",
+        "aesop"
+      ]
+    },
+    {
+      "theorem": "StarAlgEquiv.to_ringEquiv_symm",
+      "status": "Proved",
+      "proof": [
+        "rfl"
+      ]
+    },
+    {
+      "theorem": "Nat.abs_ofNat",
+      "status": "Proved",
+      "proof": [
+        "simp"
+      ]
+    },
+    {
+      "theorem": "MeasureTheory.IsFundamentalDomain.essSup_measure_restrict",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Turing.PartrecToTM2.supports_singleton",
+      "status": "Proved",
+      "proof": [
+        "simp [Supports]"
+      ]
+    },
+    {
+      "theorem": "Matroid.restrict_eq_restrict_iff",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "DirectSum.equivCongrLeft_apply",
+      "status": "Proved",
+      "proof": [
+        "rfl"
+      ]
+    },
+    {
+      "theorem": "AlgebraicGeometry.Spec.topMap_id",
+      "status": "Proved",
+      "proof": [
+        "rfl"
+      ]
+    },
+    {
+      "theorem": "MeasureTheory.restrict_trim",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "units_smul_eq_self_iff",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "AkraBazziRecurrence.GrowsPolynomially.eventually_atTop_nonneg_or_nonpos",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Multiset.coe_toList",
+      "status": "Proved",
+      "proof": [
+        "simp [toList]",
+        "exact Quotient.out_eq s"
+      ]
+    },
+    {
+      "theorem": "MeasureTheory.VectorMeasure.subset_le_of_restrict_le_restrict",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "LinearIsometryEquiv.image_closedBall",
+      "status": "Proved",
+      "proof": [
+        "simp [e.image_eq_preimage]"
+      ]
+    },
+    {
+      "theorem": "AlgebraicGeometry.ProjectiveSpectrum.Proj.stalkMap_toSpec",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "AffineSubspace.wSameSide_vadd_left_iff",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "InnerProductGeometry.angle_eq_pi_iff",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "PadicSeq.stationaryPoint_spec",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "CommMon_.id'",
+      "status": "Proved",
+      "proof": [
+        "rfl"
+      ]
+    },
+    {
+      "theorem": "CategoryTheory.EffectiveEpiFamily.transitive_of_finite",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Matrix.det_updateColumn_add_self",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "LinearMap.BilinForm.isCompl_orthogonal_of_restrict_nondegenerate",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "AlgHom.map_mul",
+      "status": "Proved",
+      "proof": [
+        "simp"
+      ]
+    },
+    {
+      "theorem": "PartitionOfUnity.exists_finset_nhd_support_subset",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "IsMax.grade",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "tprod_eq_mul_tprod_ite'",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "SeparationQuotient.lift_comp_mk",
+      "status": "Proved",
+      "proof": [
+        "rfl"
+      ]
+    },
+    {
+      "theorem": "isGreatest_union_iff",
+      "status": "Proved",
+      "proof": [
+        "simp [IsGreatest, or_and_right, and_assoc, and_left_comm]"
+      ]
+    },
+    {
+      "theorem": "Nat.or_exists_succ",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "CategoryTheory.MorphismProperty.IsMultiplicative.of_unop",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "iteratedDerivWithin_sub",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "List.mem_zip_inits_tails",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Finset.prod_sdiff_ne_prod_sdiff_iff",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Finset.diffs_subset_left",
+      "status": "Proved",
+      "proof": [
+        "intro h x hx",
+        "aesop"
+      ]
+    },
+    {
+      "theorem": "IsClosed.not_specializes",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Pairwise.eq",
+      "status": "Proved",
+      "proof": [
+        "contrapose!",
+        "aesop"
+      ]
+    },
+    {
+      "theorem": "MvQPF.Fix.rec_unique",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Substring.Valid.prevn",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "MeasureTheory.Lp.norm_const",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "LieModuleHom.congr_fun",
+      "status": "Proved",
+      "proof": [
+        "rw [h]"
+      ]
+    },
+    {
+      "theorem": "ConjAct.orbitRel_conjAct",
+      "status": "Proved",
+      "proof": [
+        "ext",
+        "simp [orbitRel_apply]"
+      ]
+    },
+    {
+      "theorem": "CategoryTheory.InjectiveResolution.homotopyEquiv_hom_ι",
+      "status": "Proved",
+      "proof": [
+        "simp [homotopyEquiv]"
+      ]
+    },
+    {
+      "theorem": "Submodule.neg_top",
+      "status": "Proved",
+      "proof": [
+        "rfl"
+      ]
+    },
+    {
+      "theorem": "CategoryTheory.Functor.initial_of_comp_full_faithful'",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Finsupp.mk_mem_graph",
+      "status": "Proved",
+      "proof": [
+        "simpa using ha"
+      ]
+    },
+    {
+      "theorem": "derivWithin.scomp",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "iSup_eq_iSup_subseq_of_monotone",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "AntisymmRel.image",
+      "status": "Proved",
+      "proof": [
+        "rw [AntisymmRel] at h ⊢",
+        "aesop"
+      ]
+    },
+    {
+      "theorem": "TrivSqZeroExt.map_comp_map",
+      "status": "Proved",
+      "proof": [
+        "aesop"
+      ]
+    },
+    {
+      "theorem": "Finsupp.prod_pow",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "CategoryTheory.MonoidalCategory.leftUnitor_inv_tensor_id",
+      "status": "Proved",
+      "proof": [
+        "coherence"
+      ]
+    },
+    {
+      "theorem": "NormedAddGroupHom.coe_comp",
+      "status": "Proved",
+      "proof": [
+        "rfl"
+      ]
+    },
+    {
+      "theorem": "OreLocalization.add_assoc",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "NonUnitalSubalgebra.gc_map_comap",
+      "status": "Proved",
+      "proof": [
+        "intro x y",
+        "rw [map_le]"
+      ]
+    },
+    {
+      "theorem": "Equiv.swap_smul_self_smul",
+      "status": "Proved",
+      "proof": [
+        "simp [smul_smul]"
+      ]
+    },
+    {
+      "theorem": "Real.cos_sq_le_one",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "LinearMap.BilinForm.IsAlt.neg",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Polynomial.exists_forall_norm_le",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "IsPerfectClosure.equiv_apply",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Submodule.mem_toSubalgebra",
+      "status": "Proved",
+      "proof": [
+        "rfl"
+      ]
+    },
+    {
+      "theorem": "Complex.tsum_exp_neg_mul_int_sq",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "List.rtakeWhile_idempotent",
+      "status": "Proved",
+      "proof": [
+        "simp only [rtakeWhile, reverse_reverse]",
+        "simp [takeWhile_takeWhile]"
+      ]
+    },
+    {
+      "theorem": "Sum.lex_acc_inr",
+      "status": "Proved",
+      "proof": [
+        "induction acb",
+        "apply Acc.intro",
+        "simp_all"
+      ]
+    },
+    {
+      "theorem": "Asymptotics.isLittleO_zero_right_iff",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Real.deriv_negMulLog",
+      "status": "Proved",
+      "proof": [
+        "simp [negMulLog_def, hx]",
+        "ring"
+      ]
+    },
+    {
+      "theorem": "Ordinal.IsFundamentalSequence.strict_mono",
+      "status": "Proved",
+      "proof": [
+        "intro",
+        "simp (config := { contextual := true }) [hf.2]"
+      ]
+    },
+    {
+      "theorem": "Set.MapsTo.comp_right",
+      "status": "Proved",
+      "proof": [
+        "rw [MapsTo]",
+        "tauto"
+      ]
+    },
+    {
+      "theorem": "Submodule.smul_le",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "NonUnitalStarSubalgebra.toNonUnitalSubring_inj",
+      "status": "Proved",
+      "proof": [
+        "exact toNonUnitalSubring_injective.eq_iff"
+      ]
+    },
+    {
+      "theorem": "isPathConnected_iff_eq",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Matrix.isUnit_det_transpose",
+      "status": "Proved",
+      "proof": [
+        "rwa [det_transpose]"
+      ]
+    },
+    {
+      "theorem": "Hyperreal.coe_inv",
+      "status": "Proved",
+      "proof": [
+        "norm_cast"
+      ]
+    },
+    {
+      "theorem": "AddCircle.norm_coe_eq_abs_iff",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Filter.EventuallyEq.mfderivWithin_eq",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Con.eq",
+      "status": "Proved",
+      "proof": [
+        "exact Quotient.eq''"
+      ]
+    },
+    {
+      "theorem": "Pi.basisFun_repr",
+      "status": "Proved",
+      "proof": [
+        "simp [basisFun]"
+      ]
+    },
+    {
+      "theorem": "Finset.lt_fold_min",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Basis.toMatrix_isUnitSMul",
+      "status": "Proved",
+      "proof": [
+        "simp [Basis.isUnitSMul]"
+      ]
+    },
+    {
+      "theorem": "Metric.toGlueR_isometry",
+      "status": "Proved",
+      "proof": [
+        "intro x y",
+        "simp only [edist_dist]",
+        "congr"
+      ]
+    },
+    {
+      "theorem": "EuclideanDomain.mod_self",
+      "status": "Proved",
+      "proof": [
+        "simp"
+      ]
+    },
+    {
+      "theorem": "FirstOrder.Language.Substructure.le_comap_of_map_le",
+      "status": "Proved",
+      "proof": [
+        "simp [map_le_iff_le_comap]"
+      ]
+    },
+    {
+      "theorem": "Matrix.charmatrix_apply_natDegree",
+      "status": "Proved",
+      "proof": [
+        "split_ifs with h <;> simp [h]"
+      ]
+    },
+    {
+      "theorem": "Filter.frequently_iff_forall_eventually_exists_and",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Multiset.product_cons",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "CategoryTheory.Sieve.functorPullback_monotone",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "LinearOrderedField.inducedMap_zero",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Complex.sin_add_sin",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "List.nodup_enum_map_fst",
+      "status": "Proved",
+      "proof": [
+        "simp",
+        "exact nodup_range _"
+      ]
+    },
+    {
+      "theorem": "PartialEquiv.source_inter_preimage_target_inter",
+      "status": "Proved",
+      "proof": [
+        "aesop"
+      ]
+    },
+    {
+      "theorem": "Fintype.mem_piFinset",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "MeasureTheory.memℒp_zero_iff_aestronglyMeasurable",
+      "status": "Proved",
+      "proof": [
+        "simp [Memℒp]"
+      ]
+    },
+    {
+      "theorem": "inv_lt_of_mabs_lt",
+      "status": "Proved",
+      "proof": [
+        "contrapose! h",
+        "simp [mabs]",
+        "right",
+        "simpa using inv_le_inv_iff.2 h"
+      ]
+    },
+    {
+      "theorem": "orthogonalProjection_inner_eq_zero",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "AlgHom.ext_of_adjoin_eq_top",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Matrix.mem_range_scalar_iff_commute_stdBasisMatrix",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "TopologicalSpace.denseRange_denseSeq",
+      "status": "Proved",
+      "proof": [
+        "rw [denseSeq]",
+        "apply Classical.choose_spec"
+      ]
+    },
+    {
+      "theorem": "List.takeD_eq_takeDTR",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "ZFSet.toSet_sdiff",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Filter.Tendsto.fst",
+      "status": "Proved",
+      "proof": [
+        "exact tendsto_fst.comp H"
+      ]
+    },
+    {
+      "theorem": "Rat.neg_normalize",
+      "status": "Proved",
+      "proof": [
+        "simp [normalize]",
+        "rfl"
+      ]
+    },
+    {
+      "theorem": "IsCompact.nonempty_iInter_of_directed_nonempty_isCompact_isClosed",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Equiv.toFun_inducedStructureEquiv_Symm",
+      "status": "Proved",
+      "proof": [
+        "rfl"
+      ]
+    },
+    {
+      "theorem": "Set.encard_eq_two",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Ideal.IsHomogeneous.sSup",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "mul_lt_mul_of_pos_right",
+      "status": "Failed",
+      "proof": null
+    },
+    {
+      "theorem": "WeierstrassCurve.ΨSq_odd",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Turing.reaches_total",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Subfield.coe_inv",
+      "status": "Proved",
+      "proof": [
+        "rfl"
+      ]
+    },
+    {
+      "theorem": "LieAlgebra.IsKilling.eq_neg_or_eq_of_eq_smul",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "LinearMap.range_rangeRestrict",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "sub_le_of_abs_sub_le_right",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "ArithmeticFunction.add_apply",
+      "status": "Proved",
+      "proof": [
+        "rfl"
+      ]
+    },
+    {
+      "theorem": "List.countP_join'",
+      "status": "Proved",
+      "proof": [
+        "intro L",
+        "induction L <;> simp [*]"
+      ]
+    },
+    {
+      "theorem": "MeasureTheory.measure_union_lt_top_iff",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "aemeasurable_union_iff",
+      "status": "Proved",
+      "proof": [
+        "simp [union_eq_iUnion, and_comm]"
+      ]
+    },
+    {
+      "theorem": "Set.isPWO_iff_exists_monotone_subseq",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Nat.mod_two_add_succ_mod_two",
+      "status": "Proved",
+      "proof": [
+        "omega"
+      ]
+    },
+    {
+      "theorem": "Finset.geomSum_ofColex_strictMono",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "FiberPrebundle.mem_pretrivializationAt_source",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Polynomial.leadingCoeff_C",
+      "status": "Proved",
+      "proof": [
+        "simp [leadingCoeff]"
+      ]
+    },
+    {
+      "theorem": "Nat.add_pos_iff_pos_or_pos",
+      "status": "Proved",
+      "proof": [
+        "omega"
+      ]
+    },
+    {
+      "theorem": "OrthonormalBasis.measurePreserving_repr",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Filter.extraction_forall_of_eventually'",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Metric.mem_ball_comm",
+      "status": "Proved",
+      "proof": [
+        "simp [mem_ball, dist_comm]"
+      ]
+    },
+    {
+      "theorem": "MeasureTheory.Measure.absolutelyContinuous_zero_iff",
+      "status": "Proved",
+      "proof": [
+        "simp [Measure.AbsolutelyContinuous]",
+        "aesop"
+      ]
+    },
+    {
+      "theorem": "UFModel.Agrees.push",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "DifferentiableAt.sum",
+      "status": "Proved",
+      "proof": [
+        "simp only [← differentiableWithinAt_univ] at *",
+        "exact DifferentiableWithinAt.sum h"
+      ]
+    },
+    {
+      "theorem": "Differentiable.sub_const",
+      "status": "Proved",
+      "proof": [
+        "simpa only [sub_eq_add_neg] using hf.add_const (-c)"
+      ]
+    },
+    {
+      "theorem": "toIocMod_periodic",
+      "status": "Proved",
+      "proof": [
+        "simp"
+      ]
+    },
+    {
+      "theorem": "strictMonoOn_dual_iff",
+      "status": "Proved",
+      "proof": [
+        "simp"
+      ]
+    },
+    {
+      "theorem": "HasDerivWithinAt.norm_sq",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Real.cos_nat_mul_pi_sub",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Nat.casesAuxOn_succ",
+      "status": "Proved",
+      "proof": [
+        "simp [Nat.casesAuxOn]"
+      ]
+    },
+    {
+      "theorem": "Submodule.ker_inclusion",
+      "status": "Proved",
+      "proof": [
+        "ext",
+        "simp [mem_ker, inclusion_apply]"
+      ]
+    },
+    {
+      "theorem": "ENNReal.zero_eq_coe",
+      "status": "Proved",
+      "proof": [
+        "norm_cast"
+      ]
+    },
+    {
+      "theorem": "Polynomial.coe_compRingHom_apply",
+      "status": "Proved",
+      "proof": [
+        "rfl"
+      ]
+    },
+    {
+      "theorem": "Part.one_mem_one",
+      "status": "Proved",
+      "proof": [
+        "simp [one_def]"
+      ]
+    },
+    {
+      "theorem": "LieModuleEquiv.symm_symm",
+      "status": "Proved",
+      "proof": [
+        "rfl"
+      ]
+    },
+    {
+      "theorem": "Set.pi_univ",
+      "status": "Proved",
+      "proof": [
+        "simp [pi]"
+      ]
+    },
+    {
+      "theorem": "Set.ncard_le_one_iff",
+      "status": "Proved",
+      "proof": [
+        "simp [ncard_eq_toFinset_card _ hs]",
+        "simp [Finset.card_le_one_iff]"
+      ]
+    },
+    {
+      "theorem": "AlgebraicGeometry.isOpenImmersion_isLocalAtTarget",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Monotone.cauchySeq_alternating_series_of_tendsto_zero",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Finset.preimage_union",
+      "status": "Proved",
+      "proof": [
+        "aesop"
+      ]
+    },
+    {
+      "theorem": "Nat.gcd_mul_left_add_left",
+      "status": "Proved",
+      "proof": [
+        "simp [gcd_comm]"
+      ]
+    },
+    {
+      "theorem": "IntermediateField.bot_toSubalgebra",
+      "status": "Proved",
+      "proof": [
+        "rfl"
+      ]
+    },
+    {
+      "theorem": "Real.image_tan_Ioo",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Real.Angle.toReal_nonneg_iff_sign_nonneg",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Ordinal.opow_le_iff_le_log",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Batteries.RBNode.Balanced.ins",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "CategoryTheory.Cat.comp_map",
+      "status": "Proved",
+      "proof": [
+        "aesop_cat"
+      ]
+    },
+    {
+      "theorem": "Set.image2_iUnion_left",
+      "status": "Proved",
+      "proof": [
+        "ext",
+        "aesop"
+      ]
+    },
+    {
+      "theorem": "FreeSemigroup.lift_comp_of'",
+      "status": "Proved",
+      "proof": [
+        "aesop"
+      ]
+    },
+    {
+      "theorem": "Polynomial.isUnit_of_self_mul_dvd_separable",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "SetTheory.PGame.mk_le_mk",
+      "status": "Proved",
+      "proof": [
+        "rfl"
+      ]
+    },
+    {
+      "theorem": "tsum_sq_fourierCoeff",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "AlgebraicGeometry.diagonal_targetAffineLocally_eq_targetAffineLocally",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "edist_pi_const_le",
+      "status": "Proved",
+      "proof": [
+        "simp [edist]"
+      ]
+    },
+    {
+      "theorem": "Matrix.kroneckerMap_assoc₁",
+      "status": "Proved",
+      "proof": [
+        "ext",
+        "simp [h]"
+      ]
+    },
+    {
+      "theorem": "HasStrictFDerivAt.approximates_deriv_on_nhds",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Subsemigroup.coe_map",
+      "status": "Proved",
+      "proof": [
+        "rfl"
+      ]
+    },
+    {
+      "theorem": "IsPGroup.comap_of_ker_isPGroup",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "MeromorphicOn.mul",
+      "status": "Proved",
+      "proof": [
+        "intro x hx",
+        "exact (hs x hx).mul (ht x hx)"
+      ]
+    },
+    {
+      "theorem": "Int.floor_neg",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Pell.y_dvd_iff",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "LinearMap.orthogonal_span_singleton_eq_to_lin_ker",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "OpenEmbedding.tendsto_nhds_iff'",
+      "status": "Proved",
+      "proof": [
+        "rw [Tendsto]",
+        "rw [← hf.map_nhds_eq]",
+        "rfl"
+      ]
+    },
+    {
+      "theorem": "LinearMap.rank_comp_le_left",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "ContinuousOrderHom.coe_copy",
+      "status": "Proved",
+      "proof": [
+        "congr"
+      ]
+    },
+    {
+      "theorem": "Set.bounded_lt_Icc",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Nat.prod_pow_pos_of_zero_not_mem_support",
+      "status": "Proved",
+      "proof": [
+        "contrapose! hf",
+        "simp",
+        "aesop"
+      ]
+    },
+    {
+      "theorem": "MvPolynomial.monomial_eq_zero",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "MeasureTheory.Measure.bind_zero_right'",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "AddSubgroup.norm_normedMk_le",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Matrix.exp_neg",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "CochainComplex.HomComplex.Cochain.congr_v",
+      "status": "Proved",
+      "proof": [
+        "simp [h]"
+      ]
+    },
+    {
+      "theorem": "Trivialization.coe_coe_fst",
+      "status": "Proved",
+      "proof": [
+        "exact e'.coe_fst' hb"
+      ]
+    },
+    {
+      "theorem": "IsStrictOrder.swap",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Path.truncate_self",
+      "status": "Proved",
+      "proof": [
+        "unfold truncate",
+        "aesop"
+      ]
+    },
+    {
+      "theorem": "Polynomial.pow_mul_divByMonic_rootMultiplicity_eq",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "HolderOnWith.ediam_image_le_of_subset",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Function.Antiperiodic.add",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Filter.bliminf_eq_liminf",
+      "status": "Proved",
+      "proof": [
+        "rw [bliminf_eq, liminf_eq]",
+        "simp [eventually_inf_principal]"
+      ]
+    },
+    {
+      "theorem": "Monotone.strictMono_iff_injective",
+      "status": "Proved",
+      "proof": [
+        "constructor",
+        "exact StrictMono.injective",
+        "exact strictMono_of_injective hf"
+      ]
+    },
+    {
+      "theorem": "tsupport_smul_subset_left",
+      "status": "Proved",
+      "proof": [
+        "simp [tsupport]",
+        "exact closure_mono (support_smul_subset_left _ _)"
+      ]
+    },
+    {
+      "theorem": "MvPolynomial.weightedHomogeneousComponent_eq_zero",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "CategoryTheory.MorphismProperty.IsInvertedBy.unop",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "LinearIsometryEquiv.mul_refl",
+      "status": "Proved",
+      "proof": [
+        "simp [mul_def]"
+      ]
+    },
+    {
+      "theorem": "BoxIntegral.IntegrationParams.hasBasis_toFilterDistortion",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Quaternion.im_idem",
+      "status": "Proved",
+      "proof": [
+        "simp [im]"
+      ]
+    },
+    {
+      "theorem": "Multiset.le_inter",
+      "status": "Failed",
+      "proof": null
+    },
+    {
+      "theorem": "DifferentiableAt.csin",
+      "status": "Proved",
+      "proof": [
+        "simp only [Complex.sin]",
+        "apply DifferentiableAt.mul",
+        "all_goals field_simp"
+      ]
+    },
+    {
+      "theorem": "Nat.even_or_odd'",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "prime_dvd_prime_iff_eq",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "StarAlgHom.norm_apply_le",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "IsGroupHom.to_isMonoidHom",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "LinearIndependent.subset_extend",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "closure_iUnion₂_le_nat",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Polynomial.reverse_natDegree",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Real.rpow_add_nat'",
+      "status": "Proved",
+      "proof": [
+        "rw [rpow_add' hx h, rpow_natCast]"
+      ]
+    },
+    {
+      "theorem": "PMF.toOuterMeasure_apply_eq_zero_iff",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Asymptotics.IsBigOWith.sup",
+      "status": "Proved",
+      "proof": [
+        "rw [IsBigOWith_def] at *",
+        "simp [h, h']"
+      ]
+    },
+    {
+      "theorem": "Rat.add_def",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "surjOn_Iic_of_monotone_surjective",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "List.length_sigma",
+      "status": "Proved",
+      "proof": [
+        "induction l₁ <;> simp [*]"
+      ]
+    },
+    {
+      "theorem": "ConvexOn.deriv_le_slope",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "List.sublistsLen_zero",
+      "status": "Proved",
+      "proof": [
+        "cases l <;> rfl"
+      ]
+    },
+    {
+      "theorem": "AntivaryOn.mul_right₀",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "SimpleGraph.Coloring.mem_colorClasses",
+      "status": "Proved",
+      "proof": [
+        "tauto"
+      ]
+    },
+    {
+      "theorem": "OrderHomClass.to_lattice_hom_apply",
+      "status": "Proved",
+      "proof": [
+        "simp"
+      ]
+    },
+    {
+      "theorem": "Prime.squarefree",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "PNat.lcm_dvd",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "WithTop.coe_max",
+      "status": "Proved",
+      "proof": [
+        "norm_cast"
+      ]
+    },
+    {
+      "theorem": "Fin.one_pos'",
+      "status": "Proved",
+      "proof": [
+        "cases n",
+        "cases NeZero.ne 0 rfl",
+        "exact zero_lt_one"
+      ]
+    },
+    {
+      "theorem": "Dense.biUnion_uniformity_ball",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "ContDiffOn.comp",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Polynomial.Monic.degree_mul_comm",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Finpartition.le",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Finset.pi_subset",
+      "status": "Proved",
+      "proof": [
+        "intro a ha",
+        "aesop"
+      ]
+    },
+    {
+      "theorem": "Finsupp.range_single_subset",
+      "status": "Proved",
+      "proof": [
+        "rintro _ ⟨x, rfl⟩",
+        "by_cases h : a = x <;> simp [h]"
+      ]
+    },
+    {
+      "theorem": "IsSquare.pow",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Polynomial.mirror_leadingCoeff",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "List.cons_diff_of_mem",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "List.le_findIdx_of_not",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Polynomial.Monic.mul_left_ne_zero",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Matrix.det_nonsing_inv_mul_det",
+      "status": "Proved",
+      "proof": [
+        "rw [← det_mul]",
+        "simp [h]"
+      ]
+    },
+    {
+      "theorem": "Polynomial.coeff_eq_zero_of_lt_natTrailingDegree",
+      "status": "Proved",
+      "proof": [
+        "contrapose! h",
+        "exact natTrailingDegree_le_of_ne_zero h"
+      ]
+    },
+    {
+      "theorem": "TopologicalSpace.IsTopologicalBasis.eq_of_forall_subset_iff",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "MeasureTheory.integrable_add_iff_integrable_left",
+      "status": "Proved",
+      "proof": [
+        "rw [← integrable_neg_iff, neg_add_rev]",
+        "simp [hf]"
+      ]
+    },
+    {
+      "theorem": "MultilinearMap.map_update_sum",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Finsupp.sigmaFinsuppLEquivPiFinsupp_apply",
+      "status": "Proved",
+      "proof": [
+        "simp [sigmaFinsuppLEquivPiFinsupp]"
+      ]
+    },
+    {
+      "theorem": "Set.graphOn_singleton",
+      "status": "Proved",
+      "proof": [
+        "simp [graphOn]"
+      ]
+    },
+    {
+      "theorem": "Filter.exists_eventually_atBot",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Set.Icc_eq_singleton_iff",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "MeasureTheory.lmarginal_update_of_mem",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Finset.sum_pow'",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "FiniteDimensional.finrank_pi",
+      "status": "Proved",
+      "proof": [
+        "simp [finrank]"
+      ]
+    },
+    {
+      "theorem": "Opposite.op_inj_iff",
+      "status": "Proved",
+      "proof": [
+        "simp"
+      ]
+    },
+    {
+      "theorem": "Set.right_mem_cIcc",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "CategoryTheory.MonoidalOpposite.unmop_hom_braiding",
+      "status": "Proved",
+      "proof": [
+        "rfl"
+      ]
+    },
+    {
+      "theorem": "StrictMonoOn.continuousWithinAt_right_of_surjOn",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Basis.mem_submodule_iff'",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Finset.le_inf_const_le",
+      "status": "Proved",
+      "proof": [
+        "simp"
+      ]
+    },
+    {
+      "theorem": "NonUnitalRingHom.comp_assoc",
+      "status": "Proved",
+      "proof": [
+        "rfl"
+      ]
+    },
+    {
+      "theorem": "Function.IsFixedPt.apply",
+      "status": "Proved",
+      "proof": [
+        "convert hx"
+      ]
+    },
+    {
+      "theorem": "Nonneg.coe_mul",
+      "status": "Proved",
+      "proof": [
+        "norm_cast"
+      ]
+    },
+    {
+      "theorem": "SemiRingCat.ofHom_apply",
+      "status": "Proved",
+      "proof": [
+        "simp [ofHom]"
+      ]
+    },
+    {
+      "theorem": "himp_iff_imp",
+      "status": "Proved",
+      "proof": [
+        "simp [himp]"
+      ]
+    },
+    {
+      "theorem": "ENNReal.toReal_le_of_le_ofReal",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Nat.Partrec.Code.eval_prec_succ",
+      "status": "Proved",
+      "proof": [
+        "simp [eval]"
+      ]
+    },
+    {
+      "theorem": "Polynomial.C_content_dvd",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "DedekindDomain.ProdAdicCompletions.isFiniteAdele_iff",
+      "status": "Proved",
+      "proof": [
+        "rfl"
+      ]
+    },
+    {
+      "theorem": "contMDiffAt_extChartAt'",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "MeasureTheory.hasSum_integral_iUnion",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "CategoryTheory.Limits.limitCurrySwapCompLimIsoLimitCurryCompLim_hom_π_π",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Matrix.mulVec_one",
+      "status": "Proved",
+      "proof": [
+        "ext",
+        "simp [mulVec, dotProduct]"
+      ]
+    },
+    {
+      "theorem": "WeierstrassCurve.Jacobian.map_addX",
+      "status": "Proved",
+      "proof": [
+        "simp [addX]"
+      ]
+    },
+    {
+      "theorem": "Basis.flag_le_ker_coord_iff",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "TopologicalSpace.NoetherianSpace.exists_open_ne_empty_le_irreducibleComponent",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "disjointed_le",
+      "status": "Proved",
+      "proof": [
+        "unfold disjointed",
+        "intro n",
+        "aesop"
+      ]
+    },
+    {
+      "theorem": "TopologicalSpace.Opens.comap_injective",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Int.clog_ofNat",
+      "status": "Proved",
+      "proof": [
+        "simp [clog]",
+        "norm_cast"
+      ]
+    },
+    {
+      "theorem": "Concept.ext",
+      "status": "Proved",
+      "proof": [
+        "cases c",
+        "cases d",
+        "congr",
+        "aesop"
+      ]
+    },
+    {
+      "theorem": "FirstOrder.Language.LHom.setOf_realize_onFormula",
+      "status": "Proved",
+      "proof": [
+        "ext",
+        "simp"
+      ]
+    },
+    {
+      "theorem": "IsBaseChange.inductionOn",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Complex.coe_basisOneI",
+      "status": "Proved",
+      "proof": [
+        "funext n",
+        "fin_cases n <;> simp [basisOneI]"
+      ]
+    },
+    {
+      "theorem": "Units.continuous_val",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "BoxIntegral.Prepartition.le_def",
+      "status": "Proved",
+      "proof": [
+        "rfl"
+      ]
+    },
+    {
+      "theorem": "DFinsupp.toFun_eq_coe",
+      "status": "Proved",
+      "proof": [
+        "rfl"
+      ]
+    },
+    {
+      "theorem": "Nat.card_Ioc",
+      "status": "Proved",
+      "proof": [
+        "simp [Ioc]",
+        "simp [LocallyFiniteOrder.finsetIoc]"
+      ]
+    },
+    {
+      "theorem": "Set.eqOn_union",
+      "status": "Proved",
+      "proof": [
+        "simp [EqOn]",
+        "aesop"
+      ]
+    },
+    {
+      "theorem": "ENNReal.inv_le_inv'",
+      "status": "Proved",
+      "proof": [
+        "simpa"
+      ]
+    },
+    {
+      "theorem": "ContinuousLinearMap.nndist_le_opNNNorm",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "SetTheory.PGame.zero_lf_inv'",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Set.Intersecting.not_mem",
+      "status": "Proved",
+      "proof": [
+        "intro h",
+        "exact hs.not_compl_mem h ha"
+      ]
+    },
+    {
+      "theorem": "Ordinal.blsub_eq_zero_iff",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Cardinal.mk_congr",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "SimpleGraph.singletonSubgraph_le_iff",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "le_iff_compact_le_imp",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Seminorm.closedBall_smul_closedBall",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "MeasureTheory.locallyIntegrable_const",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "ContDiffAt.dist",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "eq_div_of_mul_eq",
+      "status": "Proved",
+      "proof": [
+        "aesop"
+      ]
+    },
+    {
+      "theorem": "Dioph.le_dioph",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "LieSubalgebra.top_coe_submodule",
+      "status": "Proved",
+      "proof": [
+        "rfl"
+      ]
+    },
+    {
+      "theorem": "IsSigmaCompact.image_of_continuousOn",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "GradedMonoid.fst_one",
+      "status": "Proved",
+      "proof": [
+        "rfl"
+      ]
+    },
+    {
+      "theorem": "MeasureTheory.VectorMeasure.zero_apply",
+      "status": "Proved",
+      "proof": [
+        "rfl"
+      ]
+    },
+    {
+      "theorem": "MonoidHom.eq_of_eqOn_topM",
+      "status": "Proved",
+      "proof": [
+        "simpa using h"
+      ]
+    },
+    {
+      "theorem": "Multiset.card_join",
+      "status": "Proved",
+      "proof": [
+        "induction' S using Multiset.induction_on with s",
+        "all_goals simp [*]"
+      ]
+    },
+    {
+      "theorem": "Real.sqrt_sq",
+      "status": "Proved",
+      "proof": [
+        "simp [sq, h]"
+      ]
+    },
+    {
+      "theorem": "Pi.mulSingle_op",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "sbtw_cyclic_right",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "BoundedContinuousFunction.exists_extension_forall_exists_le_ge_of_closedEmbedding",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Real.Angle.tan_sub_pi",
+      "status": "Proved",
+      "proof": [
+        "simp [tan_eq_sin_div_cos]"
+      ]
+    },
+    {
+      "theorem": "CategoryTheory.Abelian.exact_iff_exact_coimage_π",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Filter.map₂_mk_eq_prod",
+      "status": "Proved",
+      "proof": [
+        "ext",
+        "simp [mem_prod_iff]"
+      ]
+    },
+    {
+      "theorem": "NonUnitalAlgHom.restrictScalars_injective",
+      "status": "Proved",
+      "proof": [
+        "intro x y",
+        "simp [DFunLike.ext_iff]"
+      ]
+    },
+    {
+      "theorem": "Int.modEq_sub",
+      "status": "Proved",
+      "proof": [
+        "apply ModEq.symm",
+        "rw [modEq_iff_dvd]"
+      ]
+    },
+    {
+      "theorem": "Measurable.nnreal_tsum",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Setoid.card_classes_ker_le",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Set.Intersecting.exists_card_eq",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Nat.le_div_two_iff_mul_two_le",
+      "status": "Proved",
+      "proof": [
+        "norm_cast",
+        "rw [Nat.le_div_iff_mul_le Nat.two_pos]"
+      ]
+    },
+    {
+      "theorem": "CategoryTheory.Limits.prod.lift_fst_snd",
+      "status": "Proved",
+      "proof": [
+        "aesop_cat"
+      ]
+    },
+    {
+      "theorem": "vsub_eq_zero_iff_eq",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "t2_iff_ultrafilter",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "affineIndependent_equiv",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Finset.preimage_compl",
+      "status": "Proved",
+      "proof": [
+        "aesop"
+      ]
+    },
+    {
+      "theorem": "Int.preimage_Ioc",
+      "status": "Proved",
+      "proof": [
+        "ext",
+        "simp [floor_lt]",
+        "intro h",
+        "simp [le_floor]"
+      ]
+    },
+    {
+      "theorem": "Set.image_id_eq",
+      "status": "Proved",
+      "proof": [
+        "aesop"
+      ]
+    },
+    {
+      "theorem": "Function.Surjective.le_map_cofinite",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Finset.prod_eq_prod_Ico_succ_bot",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "ptendsto'_nhds",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "exists_setIndependent_isCompl_sSup_atoms",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "BialgHom.id_toAlgHom",
+      "status": "Proved",
+      "proof": [
+        "rfl"
+      ]
+    },
+    {
+      "theorem": "Set.finite_mem_finset",
+      "status": "Proved",
+      "proof": [
+        "simp"
+      ]
+    },
+    {
+      "theorem": "Sbtw.ne_right",
+      "status": "Proved",
+      "proof": [
+        "contrapose! h",
+        "simp [Sbtw, h]"
+      ]
+    },
+    {
+      "theorem": "Polynomial.degree_eq_card_roots",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "IsRelPrime.neg_neg",
+      "status": "Proved",
+      "proof": [
+        "exact h.neg_left.neg_right"
+      ]
+    },
+    {
+      "theorem": "Finset.image_subset_image₂_right",
+      "status": "Proved",
+      "proof": [
+        "rw [image_subset_iff]",
+        "aesop"
+      ]
+    },
+    {
+      "theorem": "CategoryTheory.Functor.Monoidal.tensorHom_app_snd",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Units.coe_map'",
+      "status": "Proved",
+      "proof": [
+        "simp"
+      ]
+    },
+    {
+      "theorem": "ProbabilityTheory.IsMeasurableRatCDF.stronglyMeasurable_stieltjesFunction",
+      "status": "Proved",
+      "proof": [
+        "apply Measurable.stronglyMeasurable",
+        "exact measurable_stieltjesFunction hf x"
+      ]
+    },
+    {
+      "theorem": "Nat.prime_two",
+      "status": "Proved",
+      "proof": [
+        "decide"
+      ]
+    },
+    {
+      "theorem": "Turing.PartrecToTM2.trNat_default",
+      "status": "Proved",
+      "proof": [
+        "simp"
+      ]
+    },
+    {
+      "theorem": "OnePoint.nhdsWithin_coe",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Finset.smul_mem_smul",
+      "status": "Proved",
+      "proof": [
+        "simp_rw [mem_smul]",
+        "tauto"
+      ]
+    },
+    {
+      "theorem": "UniqueFactorizationMonoid.normalize_normalized_factor",
+      "status": "Proved",
+      "proof": [
+        "simp [normalizedFactors]"
+      ]
+    },
+    {
+      "theorem": "Multiset.count_cons_of_ne",
+      "status": "Proved",
+      "proof": [
+        "simp [count, h]"
+      ]
+    },
+    {
+      "theorem": "IsOfFinOrder.mem_zpowers_iff_mem_range_orderOf",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Int.ModEq.mul",
+      "status": "Proved",
+      "proof": [
+        "rw [ModEq] at *",
+        "simp [Int.mul_emod, h₁, h₂]"
+      ]
+    },
+    {
+      "theorem": "Subgroup.commutator_comm_le",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Subring.closure_induction'",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "PSet.Resp.eval_val",
+      "status": "Proved",
+      "proof": [
+        "rfl"
+      ]
+    },
+    {
+      "theorem": "DFinsupp.neLocus_zero_right",
+      "status": "Proved",
+      "proof": [
+        "aesop"
+      ]
+    },
+    {
+      "theorem": "bijective_iterateFrobenius",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Multiset.range_subset",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Nat.prime_three",
+      "status": "Proved",
+      "proof": [
+        "decide"
+      ]
+    },
+    {
+      "theorem": "prodXSubSMul.smul",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Metric.cthickening_closure",
+      "status": "Proved",
+      "proof": [
+        "simp_rw [cthickening, infEdist_closure]"
+      ]
+    },
+    {
+      "theorem": "Polynomial.not_irreducible_C",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "exists_maximal_orthonormal",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "List.IsRotated.perm",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "ModularForm.neg_apply",
+      "status": "Proved",
+      "proof": [
+        "simp"
+      ]
+    },
+    {
+      "theorem": "MeasureTheory.locallyIntegrableOn_of_locallyIntegrable_restrict",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "MeasureTheory.measure_union_add_inter₀'",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "SimpleGraph.Walk.IsCycle.not_nil",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "MeasureTheory.Lp.norm_compMeasurePreserving",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Prod.segment_subset",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "kstar_mul_le",
+      "status": "Failed",
+      "proof": null
+    },
+    {
+      "theorem": "iSup₂_disjoint_iff",
+      "status": "Proved",
+      "proof": [
+        "simp only [iSup_disjoint_iff]"
+      ]
+    },
+    {
+      "theorem": "exposedPoints_subset",
+      "status": "Proved",
+      "proof": [
+        "simp [exposedPoints]"
+      ]
+    },
+    {
+      "theorem": "GromovHausdorff.HD_below_aux2",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "CategoryTheory.Functor.essSurj_of_iso",
+      "status": "DISCARDED"
+    },
+    {
+      "theorem": "SimplexCategory.le_of_epi",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Filter.IsBoundedUnder.mono_ge",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "SMulMemClass.coeSubtype",
+      "status": "Proved",
+      "proof": [
+        "rfl"
+      ]
+    },
+    {
+      "theorem": "MeasureTheory.lintegral_tilted",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "lp.star_apply",
+      "status": "Proved",
+      "proof": [
+        "simp"
+      ]
+    },
+    {
+      "theorem": "IsSubmonoid.multiset_prod_mem",
+      "status": "Proved",
+      "proof": [
+        "induction' m using Quotient.inductionOn",
+        "simpa using hs.list_prod_mem"
+      ]
+    },
+    {
+      "theorem": "Ordinal.nadd_le_nadd",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Vector.tendsto_cons",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "ModularForm.mul_slash_SL2",
+      "status": "Proved",
+      "proof": [
+        "ext",
+        "simp [mul_slash, mul_comm]"
+      ]
+    },
+    {
+      "theorem": "Finset.isGLB_mem",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "inf_inf_distrib_right",
+      "status": "Proved",
+      "proof": [
+        "ac_rfl"
+      ]
+    },
+    {
+      "theorem": "Finset.induction_on'",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "PiTensorProduct.nonempty_lifts",
+      "status": "Proved",
+      "proof": [
+        "obtain ⟨i, hi⟩ := x",
+        "exacts [⟨_, rfl⟩, ⟨_, rfl⟩]"
+      ]
+    },
+    {
+      "theorem": "Set.image_mono",
+      "status": "Proved",
+      "proof": [
+        "rintro _ ⟨x, hx, rfl⟩",
+        "exact mem_image_of_mem _ (h hx)"
+      ]
+    },
+    {
+      "theorem": "GeneralizedContinuedFraction.of_s_tail",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Ideal.jacobson_radical_eq_jacobson",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Real.log_sqrt",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "HasProd.mul",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Batteries.HashMap.Imp.Buckets.size_eq",
+      "status": "Proved",
+      "proof": [
+        "simp [Buckets.size]"
+      ]
+    },
+    {
+      "theorem": "invMonoidHom_apply",
+      "status": "Proved",
+      "proof": [
+        "simp"
+      ]
+    },
+    {
+      "theorem": "ConvexOn.convex_lt",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Set.setOf_app_iff",
+      "status": "Proved",
+      "proof": [
+        "rfl"
+      ]
+    },
+    {
+      "theorem": "SignType.nonneg_iff_ne_neg_one",
+      "status": "Proved",
+      "proof": [
+        "cases a <;> decide"
+      ]
+    },
+    {
+      "theorem": "OrderRingHom.coe_orderAddMonoidHom_id",
+      "status": "Proved",
+      "proof": [
+        "rfl"
+      ]
+    },
+    {
+      "theorem": "LinearIsometryEquiv.comp_hasStrictFDerivAt_iff",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "setOf_isOpen_sSup",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Polynomial.leadingCoeff_prod",
+      "status": "Proved",
+      "proof": [
+        "rcases s with ⟨l⟩",
+        "simp [leadingCoeff_multiset_prod]"
+      ]
+    },
+    {
+      "theorem": "riemannZeta_neg_two_mul_nat_add_one",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Stream'.WSeq.Equiv.trans",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "MeasureTheory.VectorMeasure.restrict_le_restrict_iff",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "SimpleGraph.cliqueFree_iff",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "LieAlgebra.IsSemisimple.isSimple_of_isAtom",
+      "status": "DISCARDED"
+    },
+    {
+      "theorem": "MeasureTheory.lintegral_strict_mono_of_ae_le_of_ae_lt_on",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Prod.smul_mk_zero",
+      "status": "Proved",
+      "proof": [
+        "simp"
+      ]
+    },
+    {
+      "theorem": "CategoryTheory.ShortComplex.shortExact_iff_unop",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "FormalMultilinearSeries.compPartialSumTarget_tendsto_atTop",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "MeasureTheory.Measure.snd_prod",
+      "status": "Proved",
+      "proof": [
+        "simp [snd]"
+      ]
+    },
+    {
+      "theorem": "MvPolynomial.expand_zmod",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Real.mul_self_sqrt",
+      "status": "Proved",
+      "proof": [
+        "unfold sqrt",
+        "norm_cast",
+        "simp [h]"
+      ]
+    },
+    {
+      "theorem": "Finset.mem_inv_smul_finset_iff",
+      "status": "Proved",
+      "proof": [
+        "simp [mem_smul_finset]",
+        "aesop"
+      ]
+    },
+    {
+      "theorem": "Embedding.map_nhdsWithin_eq",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Matrix.PosSemidef.fromBlocks₁₁",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "QPF.recF_eq_of_Wequiv",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "lt_trans'",
+      "status": "Proved",
+      "proof": [
+        "intros",
+        "exact lt_of_lt_of_le ‹_› (le_of_lt ‹_›)"
+      ]
+    },
+    {
+      "theorem": "CategoryTheory.MonoOver.top_arrow",
+      "status": "Proved",
+      "proof": [
+        "rfl"
+      ]
+    },
+    {
+      "theorem": "MonovaryOn.comp_right",
+      "status": "Proved",
+      "proof": [
+        "intro x hx y hy hxy",
+        "simpa using h hx hy hxy"
+      ]
+    },
+    {
+      "theorem": "HasStrictFDerivAt.exists_lipschitzOnWith",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Rel.preimage_top",
+      "status": "Proved",
+      "proof": [
+        "simp [preimage, h]"
+      ]
+    },
+    {
+      "theorem": "MeasureTheory.lintegral_iUnion",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "LinearMap.coe_toAddHom",
+      "status": "Proved",
+      "proof": [
+        "rfl"
+      ]
+    },
+    {
+      "theorem": "CategoryTheory.Equivalence.invFunIdAssoc_hom_app",
+      "status": "Proved",
+      "proof": [
+        "simp [invFunIdAssoc]"
+      ]
+    },
+    {
+      "theorem": "summable_of_ratio_norm_eventually_le",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "MeasureTheory.AEStronglyMeasurable.ae_integrable_condKernel_iff",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "fderivWithin_csin",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Multiset.inf_union",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Complex.Gamma_integrand_deriv_integrable_A",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Ideal.IsPrime.mul_mem_pow",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Set.BijOn.bijective",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Real.arcsin_eq_neg_pi_div_two",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "LieModule.isCompl_weightSpace_zero_posFittingComp",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Rack.toEnvelGroup.mapAux.well_def",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "MeasureTheory.zero_convolution",
+      "status": "Proved",
+      "proof": [
+        "ext x",
+        "simp [convolution_def]"
+      ]
+    },
+    {
+      "theorem": "SetTheory.PGame.relabel_moveRight'",
+      "status": "Proved",
+      "proof": [
+        "rfl"
+      ]
+    },
+    {
+      "theorem": "IsLeftRegular.isSMulRegular",
+      "status": "Proved",
+      "proof": [
+        "exact h"
+      ]
+    },
+    {
+      "theorem": "UniformFun.uniformSpace_eq_inf_precomp_of_cover",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "BoundedContinuousFunction.coe_posPart",
+      "status": "Proved",
+      "proof": [
+        "rfl"
+      ]
+    },
+    {
+      "theorem": "ClosureOperator.closure_iSup₂_closure",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Function.invFun_eq_of_injective_of_rightInverse",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "MeasureTheory.Measure.rnDeriv_withDensity_left",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "convexHull_union",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "pow_eq_one_iff_cases",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "bihimp_comm",
+      "status": "Proved",
+      "proof": [
+        "simp_rw [bihimp, inf_comm]"
+      ]
+    },
+    {
+      "theorem": "Multiset.count_sub",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "isConformalMap_complex_linear",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Zspan.quotientEquiv_apply_mk",
+      "status": "Proved",
+      "proof": [
+        "rfl"
+      ]
+    },
+    {
+      "theorem": "Ordnode.Bounded.to_sep",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "FirstOrder.Language.IsFraisseLimit.isFraisse",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "ConvexOn.smul''",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "List.map_permutationsAux2'",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "MeasureTheory.continuous_setToFun_of_dominated",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Finset.affineCombination_filter_of_ne",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "IsLocalization.isInteger_mul",
+      "status": "Proved",
+      "proof": [
+        "unfold IsInteger",
+        "exact mul_mem ha hb"
+      ]
+    },
+    {
+      "theorem": "Nat.multinomial_insert",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "MeasureTheory.SimpleFunc.eapprox_comp",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Commute.units_zpow_right",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "LinearMap.continuous_of_nonzero_on_open",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "HasDerivAt.continuousOn",
+      "status": "Proved",
+      "proof": [
+        "intro x hx",
+        "exact (hderiv x hx).continuousAt.continuousWithinAt"
+      ]
+    },
+    {
+      "theorem": "ProjectiveSpectrum.ideal_le_vanishingIdeal_zeroLocus",
+      "status": "Proved",
+      "proof": [
+        "rw [vanishingIdeal]",
+        "aesop"
+      ]
+    },
+    {
+      "theorem": "ENNReal.tsum_lt_tsum",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Set.Ioo_add_bij",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "AlgHom.toRingHom_eq_coe",
+      "status": "Proved",
+      "proof": [
+        "rfl"
+      ]
+    },
+    {
+      "theorem": "Ideal.pow_sup_pow_eq_top",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "SimpleGraph.colorable_of_fintype",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Filter.HasBasis.to_hasBasis'",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "CategoryTheory.Functor.shiftIso_zero",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "MetricSpace.ext",
+      "status": "Proved",
+      "proof": [
+        "cases m",
+        "congr",
+        "exact PseudoMetricSpace.ext h"
+      ]
+    },
+    {
+      "theorem": "MeasureTheory.Measure.restrict_toMeasurable_of_sFinite",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "hasFiniteFPowerSeriesOnBall_const",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "FractionalIdeal.count_zero",
+      "status": "Proved",
+      "proof": [
+        "simp [count]"
+      ]
+    },
+    {
+      "theorem": "MeasurableSpace.cardinal_generateMeasurable_le_continuum",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "left_eq_midpoint_iff",
+      "status": "Proved",
+      "proof": [
+        "rw [eq_comm, midpoint_eq_left_iff]"
+      ]
+    },
+    {
+      "theorem": "IsExtrFilter.filter_inf",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Complex.add_conj",
+      "status": "Proved",
+      "proof": [
+        "simp [two_mul]",
+        "ext <;> simp"
+      ]
+    },
+    {
+      "theorem": "FractionalIdeal.count_mul",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Computable.list_ofFn",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Ring.DirectLimit.congr_symm_apply_of",
+      "status": "Proved",
+      "proof": [
+        "simp [congr]"
+      ]
+    },
+    {
+      "theorem": "Computation.of_thinkN_terminates",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Finset.one_lt_prod'",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Fin.foldl_zero",
+      "status": "Proved",
+      "proof": [
+        "simp [foldl]",
+        "simp [foldl.loop]"
+      ]
+    },
+    {
+      "theorem": "Hyperreal.Infinite.ne_real",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "IsGreatest.isLeast_image2_of_isLeast",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Set.image_fst_graphOn",
+      "status": "Proved",
+      "proof": [
+        "ext",
+        "simp [graphOn]"
+      ]
+    },
+    {
+      "theorem": "AddMonoidAlgebra.supDegree_add_le",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "gcd_dvd_gcd_mul_left",
+      "status": "Proved",
+      "proof": [
+        "apply gcd_dvd_gcd",
+        "all_goals simp"
+      ]
+    },
+    {
+      "theorem": "BoxIntegral.Prepartition.mem_biUnionTagged",
+      "status": "Proved",
+      "proof": [
+        "simp [biUnionTagged]"
+      ]
+    },
+    {
+      "theorem": "ProbabilityTheory.kernel.fst_map_id_prod",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "ContDiffAt.comp",
+      "status": "Proved",
+      "proof": [
+        "simpa only [← contDiffWithinAt_univ] using hg.comp_contDiffWithinAt x hf"
+      ]
+    },
+    {
+      "theorem": "subset_exterior",
+      "status": "Proved",
+      "proof": [
+        "simp [exterior_def]"
+      ]
+    },
+    {
+      "theorem": "MvPolynomial.vanishingIdeal_pointToPoint",
+      "status": "Proved",
+      "proof": [
+        "ext",
+        "simp [PrimeSpectrum.vanishingIdeal, pointToPoint]"
+      ]
+    },
+    {
+      "theorem": "LinearMap.trace_tensorProduct",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "ENNReal.rpow_eq_top_of_nonneg",
+      "status": "Proved",
+      "proof": [
+        "contrapose!",
+        "aesop"
+      ]
+    },
+    {
+      "theorem": "FractionalIdeal.coeIdeal_le_coeIdeal'",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "nnnorm_one'",
+      "status": "Proved",
+      "proof": [
+        "aesop"
+      ]
+    },
+    {
+      "theorem": "smoothSheafCommRing.eval_germ",
+      "status": "Proved",
+      "proof": [
+        "dsimp [eval]",
+        "rw [evalHom_germ]"
+      ]
+    },
+    {
+      "theorem": "SimpleGraph.map_singletonSubgraph",
+      "status": "Proved",
+      "proof": [
+        "ext <;> simp",
+        "nofun"
+      ]
+    },
+    {
+      "theorem": "Set.directedOn_iUnion",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "CochainComplex.HomComplex.Cochain.id_comp",
+      "status": "Proved",
+      "proof": [
+        "aesop_cat"
+      ]
+    },
+    {
+      "theorem": "LieDerivation.toFun_eq_coe",
+      "status": "Proved",
+      "proof": [
+        "rfl"
+      ]
+    },
+    {
+      "theorem": "Multiset.eq_union_right",
+      "status": "Proved",
+      "proof": [
+        "simp [union_def, h]"
+      ]
+    },
+    {
+      "theorem": "himp_inf_himp_cancel",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "AlgEquiv.mul_apply",
+      "status": "Proved",
+      "proof": [
+        "rfl"
+      ]
+    },
+    {
+      "theorem": "RelSeries.map_apply",
+      "status": "Proved",
+      "proof": [
+        "rfl"
+      ]
+    },
+    {
+      "theorem": "four_functions_theorem",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Multiset.Icc_eq_zero_iff",
+      "status": "Proved",
+      "proof": [
+        "simp [Icc]"
+      ]
+    },
+    {
+      "theorem": "Finset.max'_mem",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "MeasureTheory.Measure.singularPart_of_not_haveLebesgueDecomposition",
+      "status": "Proved",
+      "proof": [
+        "rw [singularPart, dif_neg h]"
+      ]
+    },
+    {
+      "theorem": "Filter.EventuallyLE.mul_le_mul'",
+      "status": "Proved",
+      "proof": [
+        "filter_upwards [hf, hg] with x hfx hgx",
+        "simp only [Pi.mul_apply]",
+        "gcongr"
+      ]
+    },
+    {
+      "theorem": "FiniteField.isSquare_iff",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Basis.sumCoords_reindex",
+      "status": "Proved",
+      "proof": [
+        "ext",
+        "simp [reindex]",
+        "rfl"
+      ]
+    },
+    {
+      "theorem": "AkraBazziRecurrence.eventually_atTop_sumTransform_ge",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Nat.bit1_ne_bit0",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "PrimeSpectrum.zeroLocus_univ",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Sylow.pow_dvd_card_of_pow_dvd_card",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "BilinForm.toMatrix_apply",
+      "status": "Proved",
+      "proof": [
+        "simp [toMatrix]"
+      ]
+    },
+    {
+      "theorem": "CategoryTheory.Functor.quasiIso'_of_map_quasiIso'",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "contMDiff_of_locally_contMDiffOn",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "CovBy.Ico_eq",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "ProjectiveSpectrum.homogeneousIdeal_le_vanishingIdeal_zeroLocus",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "cfc_nonpos",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Ideal.sup_mul_eq_of_coprime_right",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Complex.norm_int",
+      "status": "Proved",
+      "proof": [
+        "simp"
+      ]
+    },
+    {
+      "theorem": "AkraBazziRecurrence.GrowsPolynomially.of_isTheta",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "BotHom.coe_id",
+      "status": "Proved",
+      "proof": [
+        "rfl"
+      ]
+    },
+    {
+      "theorem": "EllipticCurve.ofJ1728_j",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "kstar_mono",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "IsClosed.exists_closed_singleton",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Set.Ici_subset_Ioi",
+      "status": "Proved",
+      "proof": [
+        "simp [subset_def]",
+        "aesop",
+        "exact a_1.trans_le a_2"
+      ]
+    },
+    {
+      "theorem": "Finset.prod_mulIndicator_subset",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Batteries.BinomialHeap.Imp.Heap.WF.tail?",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Zsqrtd.le_antisymm",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Set.image_add_const_Ioo",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Finset.Ioc_subset_Iic_self",
+      "status": "Proved",
+      "proof": [
+        "simpa [← coe_subset] using Set.Ioc_subset_Iic_self"
+      ]
+    },
+    {
+      "theorem": "NonUnitalStarRingHom.coe_coe",
+      "status": "Proved",
+      "proof": [
+        "rfl"
+      ]
+    },
+    {
+      "theorem": "VitaliFamily.FineSubfamilyOn.covering_disjoint_subtype",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "CategoryTheory.GrothendieckTopology.Cover.preOneHypercover_sieve₁",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "NNReal.le_inv_iff_mul_le",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "IntervalIntegrable.add",
+      "status": "Proved",
+      "proof": [
+        "rw [intervalIntegrable_iff] at *",
+        "exact Integrable.add hf hg"
+      ]
+    },
+    {
+      "theorem": "ContMDiff.codRestrict_sphere",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "List.TFAE.out",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Zspan.repr_ceil_apply",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Lagrange.degree_interpolate_lt",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "denselyOrdered_orderDual",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "isOpenMap_eval",
+      "status": "Proved",
+      "proof": [
+        "rw [isOpenMap_iff_nhds_le]",
+        "simp [nhds_pi]"
+      ]
+    },
+    {
+      "theorem": "RelEmbedding.exists_not_acc_lt_of_not_acc",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "iSup_const",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Dilation.comp_apply",
+      "status": "Proved",
+      "proof": [
+        "simp"
+      ]
+    },
+    {
+      "theorem": "contDiff_zero_fun",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Module.DirectLimit.of_f",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "MeasureTheory.Measure.exists_measure_inter_spanningSets_pos",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "UniqueMDiffWithinAt.smooth_bundle_preimage",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "lp.norm_apply_le_norm",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "isSolvable_of_comm",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Finset.disjiUnion_cons",
+      "status": "Proved",
+      "proof": [
+        "aesop"
+      ]
+    },
+    {
+      "theorem": "CircleDeg1Lift.translationNumber_conj_eq'",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Finset.noncommProd_commute",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Submodule.map_comap_le",
+      "status": "Proved",
+      "proof": [
+        "rw [map_le_iff_le_comap]"
+      ]
+    },
+    {
+      "theorem": "Complex.normSq_nonneg",
+      "status": "Proved",
+      "proof": [
+        "unfold normSq",
+        "apply add_nonneg",
+        "exacts [mul_self_nonneg _, mul_self_nonneg _]"
+      ]
+    },
+    {
+      "theorem": "CategoryTheory.GrothendieckTopology.W_adj_unit_app",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "differentiableWithinAt_zpow",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Set.subset_biUnion_of_mem",
+      "status": "Proved",
+      "proof": [
+        "simp only [subset_def, xs]",
+        "aesop"
+      ]
+    },
+    {
+      "theorem": "Con.sup_def",
+      "status": "Proved",
+      "proof": [
+        "rw [sup_eq_conGen]",
+        "congr"
+      ]
+    },
+    {
+      "theorem": "Booleanisation.lift_le_lift",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "VitaliFamily.ae_tendsto_lintegral_nnnorm_sub_div'_of_integrable",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "NonUnitalAlgHom.toMulHom_eq_coe",
+      "status": "Proved",
+      "proof": [
+        "rfl"
+      ]
+    },
+    {
+      "theorem": "infPrime_iff_infIrred",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Multiset.mem_of_mem_erase",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "MeasureTheory.Content.innerContent_mono'",
+      "status": "Proved",
+      "proof": [
+        "exact μ.innerContent_mono hU hV h2"
+      ]
+    },
+    {
+      "theorem": "MeasureTheory.addContent_union_le",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "HasFDerivWithinAt.sub",
+      "status": "Proved",
+      "proof": [
+        "simpa only [sub_eq_add_neg] using hf.add hg.neg"
+      ]
+    },
+    {
+      "theorem": "cfc_id'",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "lt_compl_self",
+      "status": "Proved",
+      "proof": [
+        "simp [lt_iff_le_and_ne, le_compl_iff_disjoint_right]"
+      ]
+    },
+    {
+      "theorem": "Equiv.Perm.disjoint_comm",
+      "status": "Proved",
+      "proof": [
+        "simp [Disjoint]",
+        "simp [or_comm]"
+      ]
+    },
+    {
+      "theorem": "Rat.intCast_eq_one",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "ContDiffOn.sinh",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "UpperHalfPlane.im_inv_neg_coe_pos",
+      "status": "Proved",
+      "proof": [
+        "simp",
+        "exact div_pos z.im_pos z.normSq_pos"
+      ]
+    },
+    {
+      "theorem": "Antitone.rightLim_le_leftLim",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "IsLeftRegular.all",
+      "status": "Proved",
+      "proof": [
+        "intro x y",
+        "simp"
+      ]
+    },
+    {
+      "theorem": "Mon_.Mon_tensor_one_mul",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "MulAction.Supports.smul",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "HasFPowerSeriesAt.hasFDerivAt",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "continuousOn_star",
+      "status": "Proved",
+      "proof": [
+        "apply Continuous.continuousOn",
+        "exact continuous_star"
+      ]
+    },
+    {
+      "theorem": "IsBoundedLinearMap.snd",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Set.wellFoundedOn_iff",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "QuadraticForm.Isometry.proj_comp_single_of_same",
+      "status": "Proved",
+      "proof": [
+        "aesop"
+      ]
+    },
+    {
+      "theorem": "TopologicalSpace.IsTopologicalBasis.sigma",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "HasFDerivAtFilter.const_smul",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "CoxeterSystem.simple_mul_simple_cancel_left",
+      "status": "Proved",
+      "proof": [
+        "simp [← mul_assoc]"
+      ]
+    },
+    {
+      "theorem": "Nat.not_prime_zero",
+      "status": "Proved",
+      "proof": [
+        "simp [Prime]"
+      ]
+    },
+    {
+      "theorem": "GroupFilterBasis.conj",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "RingHom.rangeS_top_iff_surjective",
+      "status": "Proved",
+      "proof": [
+        "simp only [rangeS, eq_top_iff]",
+        "tauto"
+      ]
+    },
+    {
+      "theorem": "CategoryTheory.ShortComplex.moduleCatCyclesIso_hom_subtype",
+      "status": "Proved",
+      "proof": [
+        "aesop_cat"
+      ]
+    },
+    {
+      "theorem": "Set.encard_tsub_one_le_encard_diff_singleton",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "MonoidHom.map_zpow'",
+      "status": "Proved",
+      "proof": [
+        "cases n",
+        "all_goals simp [hf]"
+      ]
+    },
+    {
+      "theorem": "UFModel.Models.parent_eq'",
+      "status": "Proved",
+      "proof": [
+        "simp [H.parent_eq]"
+      ]
+    },
+    {
+      "theorem": "Real.volume_ball",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "CauSeq.coe_mul",
+      "status": "Proved",
+      "proof": [
+        "norm_cast"
+      ]
+    },
+    {
+      "theorem": "Subring.op_iInf",
+      "status": "Proved",
+      "proof": [
+        "ext",
+        "simp [mem_iInf]"
+      ]
+    },
+    {
+      "theorem": "Nat.WithBot.add_one_le_of_lt",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Polynomial.natDegree_modByMonic_le",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "UpperHalfPlane.im_smul_eq_div_normSq",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "CategoryTheory.Limits.colimitLimitToLimitColimit_injective",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "SecondCountableTopology.of_separableSpace_orderTopology",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Subsemiring.smul_mem_pointwise_smul_iff",
+      "status": "Proved",
+      "proof": [
+        "revert x",
+        "exact smul_mem_smul_set_iff"
+      ]
+    },
+    {
+      "theorem": "LieSubalgebra.coe_ofLe",
+      "status": "Proved",
+      "proof": [
+        "rfl"
+      ]
+    },
+    {
+      "theorem": "GradedMonoid.GMonoid.gnpowRec_zero",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "UniformOnFun.gen_eq_preimage_restrict",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "LieAlgebra.rank_le_finrank_engel",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "IsPrimitiveRoot.orderOf",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Mathlib.Tactic.ComputeDegree.natDegree_intCast_le",
+      "status": "Proved",
+      "proof": [
+        "simp"
+      ]
+    },
+    {
+      "theorem": "orthogonalProjection_eq_self_iff",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "IsPreconnected.intermediate_value₂_eventually₂",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Submodule.sup_orthogonal_of_completeSpace",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "LinearMap.range_inl",
+      "status": "Proved",
+      "proof": [
+        "simp [SetLike.ext_iff]",
+        "simp [inl, eq_comm]"
+      ]
+    },
+    {
+      "theorem": "IsAtom.le_iff_eq",
+      "status": "Proved",
+      "proof": [
+        "rw [le_antisymm_iff, ha.le_iff]",
+        "aesop"
+      ]
+    },
+    {
+      "theorem": "Rat.divInt_nonneg",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "strongLT_of_le_of_strongLT",
+      "status": "Proved",
+      "proof": [
+        "intro i",
+        "exact lt_of_le_of_lt (hab i) (hbc i)"
+      ]
+    },
+    {
+      "theorem": "Ring.image_closure",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "QuadraticForm.equivalent_signType_weighted_sum_squared",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "max_eq_left_iff",
+      "status": "Proved",
+      "proof": [
+        "simp only [le_antisymm_iff, max_le_iff]",
+        "simp [le_max_iff]"
+      ]
+    },
+    {
+      "theorem": "Set.iInter_congr_Prop",
+      "status": "Proved",
+      "proof": [
+        "aesop"
+      ]
+    },
+    {
+      "theorem": "Monoid.Coprod.toProd_apply_inr",
+      "status": "Proved",
+      "proof": [
+        "simp [toProd]"
+      ]
+    },
+    {
+      "theorem": "SymAlg.unsym_smul",
+      "status": "Proved",
+      "proof": [
+        "rfl"
+      ]
+    },
+    {
+      "theorem": "pow_lt_one'",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "DiscreteQuotient.fiber_eq",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "round_neg_two_inv",
+      "status": "Proved",
+      "proof": [
+        "rw [round_eq]",
+        "simp"
+      ]
+    },
+    {
+      "theorem": "LinearMap.BilinForm.nonDegenerateFlip_iff",
+      "status": "Proved",
+      "proof": [
+        "aesop",
+        "exacts [a.flip, a.flip]"
+      ]
+    },
+    {
+      "theorem": "Real.sin_three_mul",
+      "status": "Proved",
+      "proof": [
+        "rw [← ofReal_inj]",
+        "simp [Complex.sin_three_mul]"
+      ]
+    },
+    {
+      "theorem": "Real.mk_neg",
+      "status": "Proved",
+      "proof": [
+        "simp [mk]",
+        "congr",
+        "simp [neg_def]"
+      ]
+    },
+    {
+      "theorem": "MeasureTheory.SimpleFunc.ennrealRatEmbed_encode",
+      "status": "Proved",
+      "proof": [
+        "simp [ennrealRatEmbed]",
+        "norm_cast"
+      ]
+    },
+    {
+      "theorem": "DirectSum.IsInternal.addSubmonoid_iSup_eq_top",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Polynomial.degree_erase_lt",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Subsemigroup.map_strictMono_of_injective",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Sym2.mem_iff_exists",
+      "status": "Proved",
+      "proof": [
+        "rfl"
+      ]
+    },
+    {
+      "theorem": "Submodule.le_one_toAddSubmonoid",
+      "status": "Proved",
+      "proof": [
+        "intro x",
+        "rintro ⟨m, hm⟩",
+        "exact ⟨m, by simp [hm.symm]⟩"
+      ]
+    },
+    {
+      "theorem": "Measurable.im",
+      "status": "Proved",
+      "proof": [
+        "fun_prop"
+      ]
+    },
+    {
+      "theorem": "Set.Ico_eq_Ico_iff",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "WeierstrassCurve.Jacobian.smul_equiv",
+      "status": "Proved",
+      "proof": [
+        "rcases hu with ⟨u, rfl⟩",
+        "exact ⟨u, rfl⟩"
+      ]
+    },
+    {
+      "theorem": "ModelWithCorners.toPartialEquiv_coe",
+      "status": "Proved",
+      "proof": [
+        "rfl"
+      ]
+    },
+    {
+      "theorem": "Set.pairwise_univ",
+      "status": "Proved",
+      "proof": [
+        "simp [Pairwise, Set.Pairwise]"
+      ]
+    },
+    {
+      "theorem": "Set.Finite.eventuallyEq_iInter",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "EReal.coe_ennreal_pos",
+      "status": "Proved",
+      "proof": [
+        "norm_cast"
+      ]
+    },
+    {
+      "theorem": "Ordnode.Bounded.mem_gt",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Equiv.conj_refl",
+      "status": "Proved",
+      "proof": [
+        "rfl"
+      ]
+    },
+    {
+      "theorem": "UpperHalfPlane.center_zero",
+      "status": "Proved",
+      "proof": [
+        "simp [center]",
+        "rfl"
+      ]
+    },
+    {
+      "theorem": "IsOpen.rightCoset",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "PowerSeries.order_monomial",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Cardinal.inductionOn",
+      "status": "Proved",
+      "proof": [
+        "revert c",
+        "rintro ⟨α⟩",
+        "apply h"
+      ]
+    },
+    {
+      "theorem": "LinearMap.adjoint_adjoint",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Filter.seq_eq_filter_seq",
+      "status": "Proved",
+      "proof": [
+        "simp [Seq.seq]"
+      ]
+    },
+    {
+      "theorem": "ENNReal.log_pow",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Int.cast_comm",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "ENNReal.iSup_ennreal",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Projectivization.Subspace.sup_span",
+      "status": "Proved",
+      "proof": [
+        "simp [span_union]"
+      ]
+    },
+    {
+      "theorem": "sdiff_lt",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "ContinuousLinearMap.prod_ext_iff",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "List.pairwise_lt_range'",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Nat.one_le_pow'",
+      "status": "Proved",
+      "proof": [
+        "rw [Nat.succ_le_iff]",
+        "simp [Nat.pow_pos]"
+      ]
+    },
+    {
+      "theorem": "AlgEquiv.arrowCongr_comp",
+      "status": "Proved",
+      "proof": [
+        "ext <;> simp"
+      ]
+    },
+    {
+      "theorem": "Equiv.Perm.prod_comp'",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "BddBelow.isBoundedUnder",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Rel.mul_edgeDensity_le_edgeDensity",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Fintype.prod_boole",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "PSet.not_nonempty_empty",
+      "status": "Proved",
+      "proof": [
+        "simp [nonempty_def]"
+      ]
+    },
+    {
+      "theorem": "aux_add",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Option.map_bind'",
+      "status": "Proved",
+      "proof": [
+        "cases x <;> cases x <;> rfl"
+      ]
+    },
+    {
+      "theorem": "ContinuousLinearMap.opNorm_le_of_nhds_zero",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Vector.map₂_cons",
+      "status": "Proved",
+      "proof": [
+        "rfl"
+      ]
+    },
+    {
+      "theorem": "WittVector.RecursionBase.solution_spec",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "exists_between_of_forall_le",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "contDiff_prod",
+      "status": "Proved",
+      "proof": [
+        "simp_rw [← contDiffOn_univ] at *",
+        "exact contDiffOn_prod h"
+      ]
+    },
+    {
+      "theorem": "ENNReal.iInf_sum",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "dist_vadd_left",
+      "status": "Proved",
+      "proof": [
+        "simp [dist_eq_norm_vsub]"
+      ]
+    },
+    {
+      "theorem": "AffineIsometryEquiv.vadd_vsub",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "add_le_mul",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Multiset.rel_refl_of_refl_on",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Nat.gcd_add_self_left",
+      "status": "Proved",
+      "proof": [
+        "simp [gcd_comm]"
+      ]
+    },
+    {
+      "theorem": "CategoryTheory.Subobject.ofLEMk_comp",
+      "status": "Proved",
+      "proof": [
+        "simp [ofLEMk]"
+      ]
+    },
+    {
+      "theorem": "PNat.one_coe",
+      "status": "Proved",
+      "proof": [
+        "norm_cast"
+      ]
+    },
+    {
+      "theorem": "differentiableAt_id'",
+      "status": "Proved",
+      "proof": [
+        "exact differentiableAt_id"
+      ]
+    },
+    {
+      "theorem": "MeasureTheory.LpToLpRestrictCLM_coeFn",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "MeasureTheory.integral_Ioi_of_hasDerivAt_of_tendsto",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "LucasLehmer.ω_pow_formula",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Representation.asAlgebraHom_single",
+      "status": "Proved",
+      "proof": [
+        "simp [asAlgebraHom_def]"
+      ]
+    },
+    {
+      "theorem": "Seminorm.ball_finset_sup_eq_iInter",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "intervalIntegral.integral_hasDerivAt_of_tendsto_ae_right",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "InfPrime.finset_inf_le",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Set.Infinite.of_image",
+      "status": "Proved",
+      "proof": [
+        "contrapose! hs",
+        "aesop",
+        "exact hs.image f"
+      ]
+    },
+    {
+      "theorem": "infClosed_infClosure",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Polynomial.ker_mapRingHom",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Order.pred_wcovBy",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "MvPolynomial.psum_def",
+      "status": "Proved",
+      "proof": [
+        "simp [psum]"
+      ]
+    },
+    {
+      "theorem": "Batteries.TransCmp.cmp_congr_left'",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "inseparable_iff_ker_uniformity",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "OrderEmbedding.monotone",
+      "status": "Proved",
+      "proof": [
+        "simp [Monotone]"
+      ]
+    },
+    {
+      "theorem": "Trivialization.coordChange_coordChange",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "vadd_mem_spanPoints_of_mem_spanPoints_of_mem_vectorSpan",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "InfPrime.inf_le",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Finset.mem_sym_iff",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "DFinsupp.toFinsupp_single",
+      "status": "Proved",
+      "proof": [
+        "aesop"
+      ]
+    },
+    {
+      "theorem": "range_two_mul",
+      "status": "Proved",
+      "proof": [
+        "ext",
+        "simp [Even]",
+        "simp [two_mul, eq_comm]"
+      ]
+    },
+    {
+      "theorem": "List.prod_map_erase",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "hasFTaylorSeriesUpToOn_top_iff'",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "StrictAntiOn.mapsTo_Ioc",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Filter.principal_mono",
+      "status": "Proved",
+      "proof": [
+        "simp"
+      ]
+    },
+    {
+      "theorem": "Ideal.exists_comap_eq_of_mem_minimalPrimes",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "MDifferentiable.comp",
+      "status": "Proved",
+      "proof": [
+        "rw [← mdifferentiableOn_univ] at *",
+        "exact hg.comp hf subset_preimage_univ"
+      ]
+    },
+    {
+      "theorem": "Nat.dvd_iff_dvd_dvd",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Algebra.trace_prod",
+      "status": "Proved",
+      "proof": [
+        "ext",
+        "all_goals simp"
+      ]
+    },
+    {
+      "theorem": "CauSeq.abv_pos_of_not_limZero",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Polynomial.eval₂_mul_noncomm",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Subgroup.conjugatesOfSet_subset_normalClosure",
+      "status": "Proved",
+      "proof": [
+        "simp [normalClosure]"
+      ]
+    },
+    {
+      "theorem": "Monotone.seq_lt_seq_of_lt_of_le",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Affine.Simplex.reindex_reindex_symm",
+      "status": "Proved",
+      "proof": [
+        "ext",
+        "simp"
+      ]
+    },
+    {
+      "theorem": "C_p_pow_dvd_bind₁_rename_wittPolynomial_sub_sum",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Equiv.Perm.Disjoint.conj",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Function.RightInverse.comp",
+      "status": "Proved",
+      "proof": [
+        "simp [RightInverse] at *",
+        "exact LeftInverse.comp hh hf"
+      ]
+    },
+    {
+      "theorem": "VectorFourier.fourierIntegral_comp_add_right",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Ideal.map_includeRight_eq",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "isLUB_iff_sSup_eq",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Tropical.rightInverse_trop",
+      "status": "Proved",
+      "proof": [
+        "tauto"
+      ]
+    },
+    {
+      "theorem": "Module.End.genEigenspace_eq_genEigenspace_finrank_of_le",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "lp.coeFn_sum",
+      "status": "Proved",
+      "proof": [
+        "simp"
+      ]
+    },
+    {
+      "theorem": "AlgEquiv.isAlgebraic_iff",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Hindman.exists_FP_of_finite_cover",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Topology.WithLowerSet.toLowerSet_inj",
+      "status": "Proved",
+      "proof": [
+        "simp"
+      ]
+    },
+    {
+      "theorem": "Complex.natCast_mul_natCast_cpow",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "HurwitzZeta.completedHurwitzZetaOdd_one_sub",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Profinite.finiteCoproduct.ι_injective",
+      "status": "Proved",
+      "proof": [
+        "intro _ _ h",
+        "injection h"
+      ]
+    },
+    {
+      "theorem": "Finset.gcd_union",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Set.le_chainHeight_iff",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "MvPowerSeries.constantCoeff_zero",
+      "status": "Proved",
+      "proof": [
+        "simp"
+      ]
+    },
+    {
+      "theorem": "Ordinal.principal_mul_two",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "monovary_inv₀",
+      "status": "Proved",
+      "proof": [
+        "simp [hf, hg]"
+      ]
+    },
+    {
+      "theorem": "IsCoveringMap.continuous",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Fin.min_val",
+      "status": "Proved",
+      "proof": [
+        "simp"
+      ]
+    },
+    {
+      "theorem": "Substring.Valid.bsize",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "smul_ceilDiv",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "continuousWithinAt_update_of_ne",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "geom_sum_eq",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "deriv_ccosh",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Monotone.map_sSup_of_continuousAt'",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Set.prod_quotient_preimage_eq_image",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Monovary.sum_mul_comp_perm_lt_sum_mul_iff",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "newton_seq_dist",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "List.asString_inj",
+      "status": "Proved",
+      "proof": [
+        "unfold asString",
+        "simp [ext_iff]"
+      ]
+    },
+    {
+      "theorem": "partialSups_disjoint_of_disjoint",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Polynomial.eval_comp",
+      "status": "Proved",
+      "proof": [
+        "simp only [eval, eval₂_comp]"
+      ]
+    },
+    {
+      "theorem": "Nat.div_ne_zero_iff_of_dvd",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "TopCat.GlueData.isOpen_iff",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Filter.EventuallyEq.contDiffWithinAt_iff",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Profinite.NobelingProof.GoodProducts.finsupp_sum_mem_span_eval",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "LinearMap.BilinForm.comp_apply",
+      "status": "Proved",
+      "proof": [
+        "rfl"
+      ]
+    },
+    {
+      "theorem": "Ordnode.BalancedSz.symm",
+      "status": "Proved",
+      "proof": [
+        "contrapose",
+        "simp [BalancedSz]",
+        "omega"
+      ]
+    },
+    {
+      "theorem": "CompositionSeries.isMaximal_eraseLast_last",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "TopCat.Presheaf.isSheaf_iff_isSheafUniqueGluing",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Basis.mk_repr",
+      "status": "Proved",
+      "proof": [
+        "rfl"
+      ]
+    },
+    {
+      "theorem": "LowerSet.sdiff_lt_left",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "AffineIsometryEquiv.symm_trans_self",
+      "status": "Proved",
+      "proof": [
+        "aesop"
+      ]
+    },
+    {
+      "theorem": "Set.image_sInter_subset",
+      "status": "Proved",
+      "proof": [
+        "intro s hs",
+        "aesop"
+      ]
+    },
+    {
+      "theorem": "ProbabilityTheory.kernel.densityProcess_fst_univ_ae",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "AbstractCompletion.map_coe",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "MeasureTheory.integral_eq_lintegral_pos_part_sub_lintegral_neg_part",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Set.subset_sUnion_of_mem",
+      "status": "Proved",
+      "proof": [
+        "simp [subset_def]",
+        "tauto"
+      ]
+    },
+    {
+      "theorem": "YoungDiagram.mem_sup",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Disjoint.inter_right'",
+      "status": "Proved",
+      "proof": [
+        "exact h.mono_right inter_subset_right"
+      ]
+    },
+    {
+      "theorem": "Nat.ceil_eq_zero",
+      "status": "Proved",
+      "proof": [
+        "rw [le_antisymm_iff, ceil_le]",
+        "simp"
+      ]
+    },
+    {
+      "theorem": "MeasureTheory.Measure.compProd_apply_prod",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "IsBoundedBilinearMap.fderivWithin",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Order.isPredLimit_toDual_iff",
+      "status": "Proved",
+      "proof": [
+        "simp [IsSuccLimit, IsPredLimit]"
+      ]
+    },
+    {
+      "theorem": "EuclideanGeometry.oangle_eq_angle_or_eq_neg_angle",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "LieModule.coe_linearMap_maxTrivLinearMapEquivLieModuleHom",
+      "status": "Proved",
+      "proof": [
+        "rfl"
+      ]
+    },
+    {
+      "theorem": "exists_vector_zero",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Matrix.Represents.add",
+      "status": "Proved",
+      "proof": [
+        "rw [represents_iff] at h h' ⊢",
+        "simp [add_mulVec, h, h']"
+      ]
+    },
+    {
+      "theorem": "Prefunctor.mapPath_comp",
+      "status": "Proved",
+      "proof": [
+        "intro c p",
+        "induction p <;> simp [*]"
+      ]
+    },
+    {
+      "theorem": "EReal.neg_le_of_neg_le",
+      "status": "Proved",
+      "proof": [
+        "rwa [← neg_neg a, neg_le_neg_iff]"
+      ]
+    },
+    {
+      "theorem": "monic_descPochhammer",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Algebra.Smooth.comp",
+      "status": "DISCARDED"
+    },
+    {
+      "theorem": "CategoryTheory.LocalizerMorphism.isEquivalence_imp",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "MulAction.card_orbit_mul_card_stabilizer_eq_card_group",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Filter.EventuallyEq.restrict",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "not_sameRay_iff_of_norm_eq",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Nat.digits_lt_base",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Sym.replicate_right_inj",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "BoxIntegral.Box.measurableSet_coe",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Set.Finite.of_diff",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "TensorProduct.rTensorHomToHomRTensor_apply",
+      "status": "Proved",
+      "proof": [
+        "simp [rTensorHomToHomRTensor]"
+      ]
+    },
+    {
+      "theorem": "Fin.predAbove_of_le_castSucc",
+      "status": "Proved",
+      "proof": [
+        "unfold predAbove",
+        "split_ifs with h",
+        "all_goals omega"
+      ]
+    },
+    {
+      "theorem": "Nat.count_one",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "slope_vadd_const",
+      "status": "Proved",
+      "proof": [
+        "ext x",
+        "simp [slope]"
+      ]
+    },
+    {
+      "theorem": "FirstOrder.Language.Embedding.comp_inj",
+      "status": "Proved",
+      "proof": [
+        "simp [DFunLike.ext_iff]"
+      ]
+    },
+    {
+      "theorem": "Matrix.sub_mulVec",
+      "status": "Proved",
+      "proof": [
+        "ext",
+        "apply sub_dotProduct"
+      ]
+    },
+    {
+      "theorem": "MonoidHom.pow_apply",
+      "status": "Proved",
+      "proof": [
+        "rfl"
+      ]
+    },
+    {
+      "theorem": "denseRange_discrete",
+      "status": "Proved",
+      "proof": [
+        "simp [DenseRange]",
+        "simp [Surjective, eq_univ_iff_forall]"
+      ]
+    },
+    {
+      "theorem": "Nat.gcd_add_mul_right_right",
+      "status": "Proved",
+      "proof": [
+        "unfold gcd",
+        "aesop"
+      ]
+    },
+    {
+      "theorem": "isLocalStructomorphOn_contDiffGroupoid_iff",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Mathlib.Tactic.CC.eq_true_of_and_eq_true_right",
+      "status": "Proved",
+      "proof": [
+        "simp_all"
+      ]
+    },
+    {
+      "theorem": "MeasureTheory.Measure.integral_comp_mul_left",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "PadicInt.ext",
+      "status": "Proved",
+      "proof": [
+        "cases x",
+        "simp_all"
+      ]
+    },
+    {
+      "theorem": "ExteriorAlgebra.ι_range_disjoint_one",
+      "status": "Proved",
+      "proof": [
+        "rw [disjoint_iff_inf_le]",
+        "aesop"
+      ]
+    },
+    {
+      "theorem": "Real.cos_pi_div_four",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "iterateFrobeniusEquiv_symm_add_apply",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "MeasureTheory.norm_condexpIndL1_le",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "LucasLehmer.sMod_lt",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Set.left_mem_Ioc",
+      "status": "Proved",
+      "proof": [
+        "simp [lt_irrefl]"
+      ]
+    },
+    {
+      "theorem": "Subgroup.MemRightTransversals.toEquiv_apply",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Finset.mem_Ioo",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "IsClosed.vadd_right_of_isCompact",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "csSup_pair",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Filter.eventually_map",
+      "status": "Proved",
+      "proof": [
+        "rfl"
+      ]
+    },
+    {
+      "theorem": "Mathlib.Meta.NormNum.isInt_eq_false",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Filter.map_inf",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Codisjoint.sup_left",
+      "status": "Proved",
+      "proof": [
+        "simp [Codisjoint] at *",
+        "simp (config := { contextual := true }) [h]"
+      ]
+    },
+    {
+      "theorem": "Fintype.prod_dvd_of_isRelPrime",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Subgroup.commutator_def",
+      "status": "Proved",
+      "proof": [
+        "rfl"
+      ]
+    },
+    {
+      "theorem": "CategoryTheory.monoidalOfHasFiniteCoproducts.tensorHom",
+      "status": "Proved",
+      "proof": [
+        "aesop_cat"
+      ]
+    },
+    {
+      "theorem": "ContinuousMultilinearMap.opNorm_le_bound",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "one_sub_goldConj",
+      "status": "Proved",
+      "proof": [
+        "ring"
+      ]
+    },
+    {
+      "theorem": "LieSubmodule.coe_toSubmodule_eq_iff",
+      "status": "Proved",
+      "proof": [
+        "simp [SetLike.ext_iff]"
+      ]
+    },
+    {
+      "theorem": "Real.mul_le_sin",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Pi.bot_apply",
+      "status": "Proved",
+      "proof": [
+        "rfl"
+      ]
+    },
+    {
+      "theorem": "Complex.differentiableOn_tsum_of_summable_norm",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "OrthonormalBasis.coe_toBasis",
+      "status": "Proved",
+      "proof": [
+        "rfl"
+      ]
+    },
+    {
+      "theorem": "nilpotent_iff_finite_descending_central_series",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Matrix.zpow_bit1",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "LeftInvariantDerivation.lift_zero",
+      "status": "Proved",
+      "proof": [
+        "norm_cast"
+      ]
+    },
+    {
+      "theorem": "PMF.pure_bind",
+      "status": "Proved",
+      "proof": [
+        "aesop"
+      ]
+    },
+    {
+      "theorem": "FiberBundle.continuousAt_totalSpace",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "MeasureTheory.SimpleFunc.pair_preimage",
+      "status": "Proved",
+      "proof": [
+        "rfl"
+      ]
+    },
+    {
+      "theorem": "EReal.image_coe_Iio",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Seminorm.neg_ball",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "le_iSup'",
+      "status": "Proved",
+      "proof": [
+        "exact le_iSup _ _"
+      ]
+    },
+    {
+      "theorem": "LinearMap.deriv",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "CategoryTheory.CatCommSq.hInv_hInv",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "contDiff_prod_mk_left",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Filter.tendsto_pure_left",
+      "status": "Proved",
+      "proof": [
+        "simp [tendsto_def]"
+      ]
+    },
+    {
+      "theorem": "List.enumFrom_eq_nil",
+      "status": "Proved",
+      "proof": [
+        "cases l <;> simp"
+      ]
+    },
+    {
+      "theorem": "Zsqrtd.dmuld",
+      "status": "Proved",
+      "proof": [
+        "simp [sqrtd]",
+        "ext <;> simp"
+      ]
+    },
+    {
+      "theorem": "Fintype.prod_bool",
+      "status": "Proved",
+      "proof": [
+        "simp"
+      ]
+    },
+    {
+      "theorem": "PowerSeries.coeff_def",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "map_fst_nhds",
+      "status": "Proved",
+      "proof": [
+        "rw [nhds_prod_eq, map_fst_prod]"
+      ]
+    },
+    {
+      "theorem": "Fin.castOrderIso_toEquiv",
+      "status": "Proved",
+      "proof": [
+        "aesop"
+      ]
+    },
+    {
+      "theorem": "Finset.Iic_eq_powerset",
+      "status": "Proved",
+      "proof": [
+        "aesop"
+      ]
+    },
+    {
+      "theorem": "LinearIndependent.cardinal_mk_le_finrank",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Equiv.piCongr'_symm_apply_symm_apply",
+      "status": "Proved",
+      "proof": [
+        "simp [piCongr']"
+      ]
+    },
+    {
+      "theorem": "InnerProductGeometry.angle_sub_eq_arccos_of_inner_eq_zero",
+      "status": "Proved",
+      "proof": [
+        "rw [← neg_eq_zero, ← inner_neg_right] at h",
+        "rw [sub_eq_add_neg, angle_add_eq_arccos_of_inner_eq_zero h]"
+      ]
+    },
+    {
+      "theorem": "Algebra.norm_algebraMap_of_basis",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Finset.sup_product_right",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Fin.zero_add",
+      "status": "Proved",
+      "proof": [
+        "simp [Fin.add_def]",
+        "simp [Nat.mod_eq_of_lt]"
+      ]
+    },
+    {
+      "theorem": "ContinuousMultilinearMap.ext_iff",
+      "status": "Proved",
+      "proof": [
+        "aesop"
+      ]
+    },
+    {
+      "theorem": "CauSeq.const_zero",
+      "status": "Proved",
+      "proof": [
+        "rfl"
+      ]
+    },
+    {
+      "theorem": "ConvexOn.average_mem_epigraph",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Nat.factorization_eq_zero_of_not_dvd",
+      "status": "Proved",
+      "proof": [
+        "simp [factorization, h]"
+      ]
+    },
+    {
+      "theorem": "divp_inv",
+      "status": "Proved",
+      "proof": [
+        "simp [divp]"
+      ]
+    },
+    {
+      "theorem": "WeierstrassCurve.Jacobian.Point.toAffine_of_equiv",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "OrderIso.tendsto_atTop",
+      "status": "Proved",
+      "proof": [
+        "simp [Tendsto]"
+      ]
+    },
+    {
+      "theorem": "mul_kstar_le_kstar",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Complex.abs_cpow_of_ne_zero",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "CategoryTheory.Sheaf.Hom.add_app",
+      "status": "Proved",
+      "proof": [
+        "rfl"
+      ]
+    },
+    {
+      "theorem": "smul_ne_zero",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Finset.sigmaLift_nonempty",
+      "status": "Proved",
+      "proof": [
+        "simp [sigmaLift, nonempty_iff_ne_empty]"
+      ]
+    },
+    {
+      "theorem": "Mathlib.Meta.NormNum.isRat_inv_pos",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Finsupp.iInf_ker_lapply_le_bot",
+      "status": "Proved",
+      "proof": [
+        "aesop"
+      ]
+    },
+    {
+      "theorem": "IsLUB.exists_seq_monotone_tendsto",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "NNReal.tendsto_rpow_atTop",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "NormedSpace.vonNBornology_eq",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "one_lt_of_lt_mul_left",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Function.mulSupport_update_of_ne_one",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Directed.le_iSup",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "min_le_mul_of_one_le_right",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Function.update_idem",
+      "status": "Proved",
+      "proof": [
+        "ext j",
+        "obtain rfl | hj := eq_or_ne j a <;> simp [*]"
+      ]
+    },
+    {
+      "theorem": "List.Nat.mem_antidiagonalTuple",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "String.revPosOfAux_eq",
+      "status": "Proved",
+      "proof": [
+        "rfl"
+      ]
+    },
+    {
+      "theorem": "uniformContinuous_snd",
+      "status": "Proved",
+      "proof": [
+        "rw [uniformContinuous_iff]",
+        "simp [instUniformSpaceProd]"
+      ]
+    },
+    {
+      "theorem": "List.Perm.kunion_left",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "MeasureTheory.measure_inter_lt_top_of_left_ne_top",
+      "status": "Proved",
+      "proof": [
+        "apply lt_of_le_of_lt (measure_mono inter_subset_left)",
+        "exact Ne.lt_top hs_finite"
+      ]
+    },
+    {
+      "theorem": "Finset.piecewise_congr",
+      "status": "Proved",
+      "proof": [
+        "ext i",
+        "by_cases h : i ∈ s <;> simp [*]"
+      ]
+    },
+    {
+      "theorem": "antisymm_iff",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "TensorProduct.toDirectLimit_tmul_of",
+      "status": "Proved",
+      "proof": [
+        "simp [toDirectLimit]",
+        "simp [DirectLimit.lift_of]"
+      ]
+    },
+    {
+      "theorem": "UniqueMDiffOn.smooth_bundle_preimage",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "IsGreatest.upperBounds_eq",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "SetTheory.PGame.le_of_forall_lt",
+      "status": "Proved",
+      "proof": [
+        "rw [le_iff_forall_lf]",
+        "exact ⟨fun i => lf_of_lt (h₁ i), fun j => lf_of_lt (h₂ j)⟩"
+      ]
+    },
+    {
+      "theorem": "MeasureTheory.snorm_le_snorm_mul_snorm'_of_norm",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Set.iInter_subset",
+      "status": "Proved",
+      "proof": [
+        "tauto"
+      ]
+    },
+    {
+      "theorem": "BoxIntegral.Prepartition.splitMany_le_split",
+      "status": "Proved",
+      "proof": [
+        "rw [splitMany]",
+        "exact s.inf_le hp"
+      ]
+    },
+    {
+      "theorem": "tensorQuotEquivQuotSMul_symm_mk",
+      "status": "Proved",
+      "proof": [
+        "rfl"
+      ]
+    },
+    {
+      "theorem": "Rel.dom_mono",
+      "status": "Proved",
+      "proof": [
+        "unfold dom",
+        "aesop"
+      ]
+    },
+    {
+      "theorem": "contDiffAt_map_inverse",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Real.pow_arith_mean_le_arith_mean_pow_of_even",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Polynomial.natDegree_C_add",
+      "status": "Proved",
+      "proof": [
+        "rw [add_comm, natDegree_add_C]"
+      ]
+    },
+    {
+      "theorem": "ZNum.ofInt'_neg",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "AddSubmonoid.mem_one",
+      "status": "Proved",
+      "proof": [
+        "rfl"
+      ]
+    },
+    {
+      "theorem": "LucasLehmer.X.card_units_lt",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Batteries.RBSet.upperBound?_exists",
+      "status": "Proved",
+      "proof": [
+        "simp [upperBound?]",
+        "rw [upperBoundP?_exists]"
+      ]
+    },
+    {
+      "theorem": "Matrix.kroneckerTMul_add",
+      "status": "Proved",
+      "proof": [
+        "ext",
+        "simp [tmul_add]"
+      ]
+    },
+    {
+      "theorem": "Finset.surj_on_of_inj_on_of_card_le",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Set.biUnion_range",
+      "status": "Proved",
+      "proof": [
+        "aesop"
+      ]
+    },
+    {
+      "theorem": "t0Space_iff_uniformity'",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Antivary.sum_smul_le_sum_comp_perm_smul",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "LinearMap.finiteDimensional_of_det_ne_one",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Complex.toBasis_orthonormalBasisOneI",
+      "status": "Proved",
+      "proof": [
+        "simp [orthonormalBasisOneI]"
+      ]
+    },
+    {
+      "theorem": "CategoryTheory.Iso.self_symm_id",
+      "status": "Proved",
+      "proof": [
+        "ext <;> simp"
+      ]
+    },
+    {
+      "theorem": "Rep.linearization_ε_inv_hom_apply",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Subfield.not_mem_of_not_mem_closure",
+      "status": "Proved",
+      "proof": [
+        "contrapose! hP",
+        "exact subset_closure hP"
+      ]
+    },
+    {
+      "theorem": "MvPowerSeries.coeff_C_mul",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "CochainComplex.mk'_d_1_0",
+      "status": "Proved",
+      "proof": [
+        "simp [mk']"
+      ]
+    },
+    {
+      "theorem": "of_quotient_center_nilpotent",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "differentiableWithinAt_univ",
+      "status": "Proved",
+      "proof": [
+        "simp [DifferentiableWithinAt, DifferentiableAt]"
+      ]
+    },
+    {
+      "theorem": "Matrix.Pivot.listTransvecCol_mul_last_row_drop",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Set.surjOn_singleton",
+      "status": "Proved",
+      "proof": [
+        "simp [SurjOn]"
+      ]
+    },
+    {
+      "theorem": "Prod.snd_kstar",
+      "status": "Proved",
+      "proof": [
+        "rfl"
+      ]
+    },
+    {
+      "theorem": "Complex.I_ne_zero",
+      "status": "Proved",
+      "proof": [
+        "norm_num [I]",
+        "simp [ext_iff]"
+      ]
+    },
+    {
+      "theorem": "CategoryTheory.MonoidalClosed.uncurry_injective",
+      "status": "Proved",
+      "proof": [
+        "intro _ _ _",
+        "simp_all [uncurry]"
+      ]
+    },
+    {
+      "theorem": "SetTheory.PGame.Numeric.neg",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "IsSl2Triple.f_ne_zero",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "ContinuousMap.hasBasis_compactConvergenceUniformity",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Ordinal.derivBFamily_isNormal",
+      "status": "Proved",
+      "proof": [
+        "rw [derivBFamily]",
+        "apply derivFamily_isNormal"
+      ]
+    },
+    {
+      "theorem": "NNReal.tendsto_coe_atTop",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "exists_mem_frontier_infDist_compl_eq_dist",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Sublattice.map_equiv_eq_comap_symm",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Finsupp.mem_neLocus",
+      "status": "Proved",
+      "proof": [
+        "simp [neLocus]",
+        "contrapose!",
+        "simp (config := { contextual := true })"
+      ]
+    },
+    {
+      "theorem": "ProbabilityTheory.kernel.compProdFun_tsum_left",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Finmap.mem_lookup_union_middle",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "MonoidHom.eqOn_closure",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Finpartition.parts_nonempty",
+      "status": "Proved",
+      "proof": [
+        "rw [nonempty_iff_ne_empty]",
+        "rwa [Ne, parts_eq_empty_iff]"
+      ]
+    },
+    {
+      "theorem": "Polynomial.degree_map_eq_iff",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "ContinuousMap.Homotopic.piMap",
+      "status": "Proved",
+      "proof": [
+        "constructor",
+        "apply Homotopy.piMap",
+        "intro",
+        "apply (F _).some"
+      ]
+    },
+    {
+      "theorem": "CategoryTheory.Functor.ShiftSequence.induced_shiftIso_hom_app_obj",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "LinearMap.charpoly_natDegree",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "FiniteDimensional.finrank_eq_zero_iff_isTorsion",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Multiset.ndinter_subset_right",
+      "status": "Proved",
+      "proof": [
+        "simp [subset_iff]"
+      ]
+    },
+    {
+      "theorem": "IntermediateField.AdjoinSimple.norm_gen_eq_one",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "lp.mem_lp_const_smul",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Complex.cpow_ofNat_inv_pow",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Set.sUnion_subset_iff",
+      "status": "Proved",
+      "proof": [
+        "simp [subset_def]",
+        "aesop"
+      ]
+    },
+    {
+      "theorem": "List.nodup_permutations'Aux_iff",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Set.Ioc_union_Ioi'",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Subalgebra.map_toSubsemiring",
+      "status": "Proved",
+      "proof": [
+        "rfl"
+      ]
+    },
+    {
+      "theorem": "MulAction.set_mem_fixedBy_of_subset_fixedBy",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "negSucc_zsmul",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "SimpleGraph.Walk.dropUntil_copy",
+      "status": "Proved",
+      "proof": [
+        "aesop"
+      ]
+    },
+    {
+      "theorem": "LieSubmodule.mem_baseChange_iff",
+      "status": "Proved",
+      "proof": [
+        "rfl"
+      ]
+    },
+    {
+      "theorem": "zpow_lt_iff_lt",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Mathlib.Tactic.Abel.term_smul",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Matrix.nnnorm_def",
+      "status": "Proved",
+      "proof": [
+        "simp"
+      ]
+    },
+    {
+      "theorem": "Subgroup.coe_pi",
+      "status": "Proved",
+      "proof": [
+        "rfl"
+      ]
+    },
+    {
+      "theorem": "deriv_pi",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "openEmbedding_sigma_map",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "RingHom.codomain_trivial_iff_map_one_eq_zero",
+      "status": "Proved",
+      "proof": [
+        "simp [eq_comm]"
+      ]
+    },
+    {
+      "theorem": "Matroid.Basis.exchange",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "ULower.up_down",
+      "status": "Proved",
+      "proof": [
+        "simp [up]",
+        "exact (equiv α).symm_apply_apply a"
+      ]
+    },
+    {
+      "theorem": "Polynomial.ne_zero_of_mem_roots",
+      "status": "Proved",
+      "proof": [
+        "aesop"
+      ]
+    },
+    {
+      "theorem": "Batteries.RBNode.lowerBound?_le'",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "Finite.card_le_of_injective",
+      "status": "Proved",
+      "proof": [
+        "cases nonempty_fintype β",
+        "exact Nat.card_le_card_of_injective f hf"
+      ]
+    },
+    {
+      "theorem": "Subgroup.mem_ofUnits_iff_toUnits_mem",
+      "status": "Proved",
+      "proof": [
+        "simp [ofUnits]",
+        "aesop"
+      ]
+    },
+    {
+      "theorem": "LieAlgebra.exists_engelian_lieSubalgebra_of_lt_normalizer",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "AffineMap.congr_fun",
+      "status": "Proved",
+      "proof": [
+        "rw [h]"
+      ]
+    },
+    {
+      "theorem": "GeneralizedContinuedFraction.compExactValue_correctness_of_stream_eq_some",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "LinearIndependent.linearIndependent_extend",
+      "status": "Open",
+      "proof": null
+    },
+    {
+      "theorem": "AffineSubspace.subtypeₐᵢ_toAffineMap",
+      "status": "Proved",
+      "proof": [
+        "rfl"
+      ]
+    },
+    {
+      "theorem": "PosSMulReflectLT.of_pos",
+      "status": "DISCARDED"
+    },
+    {
+      "theorem": "Polynomial.nextCoeff_ne_zero",
+      "status": "Proved",
+      "proof": [
+        "simp [nextCoeff]"
+      ]
+    },
+    {
+      "theorem": "MeasureTheory.lintegral_zero",
+      "status": "Proved",
+      "proof": [
+        "simp"
+      ]
+    },
+    {
+      "theorem": "HasDerivWithinAt.comp_hasFDerivWithinAt_of_eq",
+      "status": "Proved",
+      "proof": [
+        "rw [hy] at hh",
+        "exact hh.comp_hasFDerivWithinAt x hf hst"
+      ]
+    }
+  ]
+}

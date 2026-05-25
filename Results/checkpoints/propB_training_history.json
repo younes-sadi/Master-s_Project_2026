@@ -1,0 +1,47 @@
+{
+  "args": {
+    "data_path": "../ReProver/data/leandojo_benchmark_4/random",
+    "split": "train",
+    "trace_dirs": [],
+    "real_pairs_json": "../ReProver/outputs/dpo_real_pairs.json",
+    "max_examples": 10000,
+    "model_id": "internlm/internlm2_5-step-prover",
+    "use_lora": true,
+    "lora_rank": 8,
+    "lora_alpha": 16,
+    "beta": 0.1,
+    "epochs": 3,
+    "batch_size": 1,
+    "grad_accum": 16,
+    "lr": 5e-05,
+    "grad_clip": 1.0,
+    "warmup_ratio": 0.05,
+    "max_prompt_len": 640,
+    "max_tactic_len": 64,
+    "seed": 42,
+    "out_dir": "checkpoints/internlm_propB_v3"
+  },
+  "history": [
+    {
+      "loss": 0.06565924167416577,
+      "reward_margin": 8.75253276843988,
+      "chosen_better": 0.9844,
+      "epoch": 1,
+      "elapsed_s": 8468.673370838165
+    },
+    {
+      "loss": 0.0005193324256227602,
+      "reward_margin": 12.71402985082315,
+      "chosen_better": 1.0,
+      "epoch": 2,
+      "elapsed_s": 8501.865936279297
+    },
+    {
+      "loss": 0.00015588491413267547,
+      "reward_margin": 13.620098665179603,
+      "chosen_better": 1.0,
+      "epoch": 3,
+      "elapsed_s": 8638.006213665009
+    }
+  ]
+}
